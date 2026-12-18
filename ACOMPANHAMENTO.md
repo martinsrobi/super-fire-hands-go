@@ -97,6 +97,7 @@ No celular, os botões de toque controlam o Jogador 1.
 | 50 | Jogo dependia de internet a cada abertura pelo link | 22 | O app guarda o jogo no celular: depois da 1ª vez, abre mesmo sem internet (o online continua precisando de internet para conectar) |
 | 51 | Sem ícone próprio | 22 | Ícone feito com o **logo desenhado pelo sobrinho** (SUPER em cima, FIRE HANDS GO embaixo, no papel do desenho) |
 | 52 | Horizonte no meio da tela, muito chão vazio | 22 | Cada cenário é encaixado pela própria linha do horizonte, logo acima dos pés dos lutadores; aparece mais cenário (cachoeiras, arcos, ruínas) e menos chão |
+| 53 | CPU fácil demais no Normal e no Difícil | 22 | **Fácil** igual; **Normal** = o antigo Difícil; **Difícil** novo: pensa 2× mais rápido, defende 55% dos golpes, quebra a defesa com rasteira, usa o especial quase sempre, pune quem erra golpe de perto e bate 30% mais forte. Medido com o jogador parado por 12 s: perde 20 de vida no Fácil, 26 no Normal e 53 no Difícil (de 200) |
 
 ### 🔜 Próximos (prioridade)
 
