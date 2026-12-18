@@ -1,0 +1,253 @@
+# SUPER FIRE HANDS GO — Acompanhamento e Backlog
+
+> Jogo de luta 2D feito a partir dos desenhos do sobrinho.
+> **Versão atual:** Fase 20 (`v20.0`) · 18/12/2026 · **Jogar:** https://martinsrobi.github.io/super-fire-hands-go/ · arquivo `Super_Fire_Hands_Go_Phase20.html` (16 MB; offline, exceto o modo online)
+> **Repositório:** https://github.com/martinsrobi/super-fire-hands-go
+
+---
+
+## 1. Histórico de versões
+
+| Fase | O que mudou | Quem fez |
+|---|---|---|
+| 16 | Base: 10 lutadores, 4 cenários, CPU, combo de 3, especial, treino, toque no celular | Robson |
+| 17 | **BLINDMEN** com a arte definitiva (pose `charge`, `fireHands`, `palmBurst`), botão **SORTEAR** na seleção | Robson |
+| 18 | Impacto, contagem, relógio, HUD do desenho, tela WINER, 2 jogadores, controle de videogame, IA com 3 níveis, sons novos, nomes do desenho, galeria extra, arquivo 3× menor e offline | Claude (base: Fase 17 do Robson) |
+| 20 | **Modo ONLINE**: cada um no seu celular, com código de sala; jogo publicado no GitHub Pages | Claude |
+| 19 | Tela sem esticar no celular, resolução dobrada, cenários ampliados por IA (EDSR), lutadores maiores na cozinha, selva e fundo do mar, sombra no chão, teclas que não se perdem em quadros lentos | Claude |
+
+---
+
+## 2. Como o jogo está hoje
+
+**Lutadores (11):** BLINDMEN, Ninja, Nightmare Maker, Beast Master, Roboss, Dr. Kabum, Cosmic Slime, Gladiator, Kooco, Monster, Rock + Sortear.
+
+**Cenários (4):** Nightmare House, The Jungle, The Kitchen, Under Sea.
+
+**Modos:** 1 jogador × CPU (Fácil / Normal / Difícil) · 2 jogadores no mesmo teclado ou com 2 controles · **🌐 Online (cada um no seu celular)** · Treino.
+
+**Regras:** melhor de 3 rounds · 200 de vida · round de 60 s (se o tempo acabar, vence quem tiver mais vida; empate repete o round).
+
+### Controles
+
+| Ação | 1 jogador | J1 (modo 2 jogadores) | J2 (modo 2 jogadores) | Controle de videogame |
+|---|---|---|---|---|
+| Andar | ← → | A D | ← → | Direcional / analógico |
+| Pular | X ou ↑ | W | ↑ | A (botão de baixo) |
+| Defender | ↓ | S | ↓ | Direcional para baixo |
+| Golpe | Z | F | K ou Num 1 | X |
+| Chute | A | G | L ou Num 2 | Y |
+| Poder | C | H | Ç ou Num 3 | B |
+| Especial (barra cheia) | V | T | O ou Num 0 | RB / RT |
+| **Rasteira** (passa pela defesa) | ↓ + Chute | S + G | ↓ + L | Baixo + Y |
+| Pausa | P | P | P | — |
+
+No celular, os botões de toque controlam o Jogador 1.
+
+---
+
+## 3. Backlog
+
+### ✅ Resolvido
+
+| # | Item | Fase | Como ficou |
+|---|---|---|---|
+| 1 | BLINDMEN jogável | 17 | Arte definitiva com cabelo de fogo, viseira e "Fire Hands" |
+| 2 | Escolher lutador por sorteio | 17 | Card "?" na seleção |
+| 3 | 5 s em que a CPU ficava parada e apanhava de graça | 18 | Contagem **ROUND · 3 · 2 · 1 · LUTE!** trava os dois lados |
+| 4 | Ficar parado reduzia o dano a 45% | 18 | Removido |
+| 5 | Especial fraco (24) | 18 | Agora tira **45** (≈ 22% da vida) |
+| 6 | Golpe sem sensação de impacto | 18 | Pausa curta no acerto (hit-stop), tremor de câmera e vibração no celular |
+| 7 | Defender o tempo todo era seguro | 18 | **Rasteira** (↓ + Chute) passa pela defesa; a CPU também usa |
+| 8 | Sprites desenhados e nunca usados | 18 | `hit` vira o 2º soco do combo, `crouch` aparece ao aterrissar e na rasteira, `low` é a rasteira |
+| 9 | Sem tempo de round | 18 | Relógio de 60 s (fica vermelho nos últimos 10 s) |
+| 10 | Barra de vida diferente do desenho | 18 | Barra cinza com vida vermelha e ponta laranja e amarela (como no papel), rastro branco do dano e pisca com vida baixa |
+| 11 | Logo VS do desenho | 18 | V azul e S vermelho entre as barras |
+| 12 | Placar só em texto | 18 | Bolinhas de round ganho embaixo de cada barra |
+| 13 | Tela de vitória | 18 | Tela **WINER!** com o vencedor, o placar e os botões **REVANCHE** e **PERSONAGENS** |
+| 14 | Tecla R recarregava a página no meio da luta | 18 | Removida; a revanche é pela tela final |
+| 15 | Só dava para jogar contra a CPU | 18 | **Modo 2 jogadores** no mesmo teclado |
+| 16 | Sem suporte a controle | 18 | Controles de videogame (1 ou 2) |
+| 17 | CPU previsível e sem defesa | 18 | 3 níveis: defende reagindo, usa rasteira contra quem defende, solta poder de longe (Normal e Difícil) |
+| 18 | Faltavam sons | 18 | Bipes da contagem, som de "LUTE!", aviso de barra de especial cheia, som de aterrissagem |
+| 19 | Música sempre igual | 18 | Acelera quando alguém está com menos de 25% de vida |
+| 20 | Fundo do mar sem som abafado | 18 | Filtro "debaixo d'água" em todos os sons do Under Sea |
+| 21 | Nomes diferentes dos do desenho | 18 | Beast Master, Gladiator, Monster; cenários com os nomes que ele escreveu |
+| 22 | Galeria dos desenhos | 18 | Seção **EXTRA** com 13 desenhos (ver seção 5) |
+| 23 | Precisava de internet para abrir | 18 | Motor do jogo (Phaser 3.80.1) embutido no arquivo |
+| 24 | Arquivo de 47 MB (lento no celular) | 18 | Imagens convertidas para WebP: **15 MB** no total, já com a galeria |
+| 25 | Botão de som tampava o VS durante a luta | 18 | Botão foi para baixo, junto do Pausa |
+| 26 | Imagem esticada no celular (a tela 960×540 era puxada para o formato do aparelho, uns 20% mais larga no seu) | 19 | A largura do jogo segue o formato da tela (de 960 a 1280); nada mais distorce |
+| 27 | Desenho borrado no celular | 19 | Em telas de alta densidade o jogo é desenhado em resolução dobrada (1920×1080 ou mais); textos e barras também |
+| 28 | Cenários em baixa resolução | 19 | Os 4 cenários foram ampliados 2× por super-resolução com IA (EDSR): de 1086×362 para 2172×724 cada |
+| 29 | Cenário esticado de forma desigual (mais largo que alto) | 19 | Escala igual nos dois sentidos, centralizado |
+| 30 | Cozinha grande demais em relação aos lutadores | 19 | Lutadores maiores por cenário: cozinha ×1,24 · selva ×1,12 · fundo do mar ×1,12 · Nightmare House ×1 (`DATA.stageScale`) |
+| 31 | Sem sombra no chão | 19 | Sombra suave embaixo de cada lutador; diminui e clareia no pulo e é mais fraca debaixo d'água |
+| 32 | Toque rápido na tecla às vezes não contava (quando o jogo ficava lento) | 19 | As teclas são registradas no momento do aperto, não no próximo quadro |
+| 41 | Multiplayer só no mesmo aparelho | 20 | **Modo ONLINE**: CRIAR SALA gera um código de 4 letras; o outro digita e ENTRA. Cada um escolhe o lutador; o anfitrião escolhe a fase e começa |
+| 42 | Jogo só como arquivo no celular | 20 | Publicado em https://martinsrobi.github.io/super-fire-hands-go/ (repositório público, com a galeria) |
+| 43 | Pausa, vitória, revanche e saída no online | 20 | Pausa em qualquer celular pausa os dois; telas de vitória e derrota em cada lado; revanche pelo anfitrião; quem sai volta ao menu e o outro é avisado |
+| 44 | Queda de conexão | 20 | Sinal de "estou aqui" a cada 2 s; sem sinal por 7 s, os dois voltam ao menu com aviso |
+
+### 🔜 Próximos (prioridade)
+
+| # | Item | Depende de |
+|---|---|---|
+| 33 | **Narrador com a voz do sobrinho** ("ROUND 1", "LUTE!", "K.O.!", "WINER!", nome de cada lutador) | Gravação dele (celular + Audacity) |
+| 34 | Grito de cada personagem no especial | Gravação |
+| 35 | **X.MAX** jogável (raios, rápido) | Arte das poses |
+| 36 | Uma música por cenário | Músicas (BeepBox ou arquivos livres) |
+| 37 | Golpe único por personagem (choque de poderes Nightmare × Ninja, desarme do Dr. Kabum, onda do Monster, cipó do Beast Master…) | Código + algumas artes extras |
+| 38 | Pose de vitória própria na tela WINER | Arte `win` de cada lutador |
+| 39 | Menu de som com 3 volumes (música / efeitos / voz) | — |
+| 40 | **Cenários novos em alta resolução** (a ampliação por IA melhora, mas não cria detalhe que não existe) | Gerar as 4 imagens de novo (ver seção 8) |
+
+- Online: controle de videogame também no celular do convidado.
+- Online: medir o atraso (ping) e mostrar na tela.
+
+### 📋 Ideias para depois
+
+- Perigos de cenário: estalactite caindo, tubarão passando, facas da cozinha, cipós da selva.
+- Modo Arcade (enfrentar todos) com chefe dos **MYTHS** (vampiro, fantasma, Frankenstein, múmia, lobisomem, caveira).
+- MYTHS desbloqueáveis, conquistas e recordes salvos no aparelho.
+- Galeria ligada aos personagens: o desenho original aparece ao lado do lutador.
+- Câmera lenta no golpe final do K.O.
+- Redesenhar o Ninja mais fiel ao desenho (cabelo preto comprido, aura vermelha, kunai).
+- Celular em pé: o jogo fica pequeno no meio da tela; o ideal é mostrar "gire o celular".
+- Instalar como app (PWA) com ícone na tela inicial.
+- Reorganizar os dados para cada personagem ser um bloco único (hoje há ~15 listas por posição, ver seção 7).
+
+### ❓ Perguntas para o sobrinho
+
+1. O que significa o **X laranja** que aparece perto dos lutadores nos desenhos?
+2. O nome certo é **KOOCD**, **COOKD** ou **KOOCO**?
+3. Qual é o poder do **X.MAX**?
+4. Os **MYTHS** são do bem, do mal ou chefes?
+5. Qual a frase de vitória de cada um?
+6. Quem ele quer colocar nas vagas **CREATIVS**?
+7. Topa gravar a voz do narrador?
+
+---
+
+## 4. Testes da Fase 19
+
+Os testes rodaram em navegador automático (Chrome). **Foram 3 rodadas seguidas com 49 de 49 aprovados** e nenhum erro no console. Os 35 testes da Fase 18 continuam valendo e entraram 14 novos.
+
+| Área | Teste | Resultado |
+|---|---|---|
+| Arquivo | Abre sem nenhum pedido à internet | ✅ |
+| Galeria | Tem 13 desenhos · abre o desenho certo · botão próximo · seta do teclado · fecha com Esc · abre pelo menu | ✅ ×6 |
+| Menu | Nomes do desenho nos lutadores e nos cenários | ✅ ×2 |
+| Contagem | Trava os dois (CPU parada, golpe ignorado) · libera a luta no fim | ✅ ×2 |
+| Relógio | Aparece e conta · tempo esgotado decide por vida · placar vai a 1 × 0 | ✅ ×3 |
+| Combate | Soco acerta · rasteira passa pela defesa (dano cheio) · especial tira 45 · rastro de dano · pose de aterrissagem · CPU ataca e causa dano | ✅ ×6 |
+| Fim de luta | Tela WINER aparece · revanche zera a luta · Pausa → Personagens volta ao menu | ✅ ×3 |
+| 2 jogadores | Rótulos mudam · CPU não controla o J2 · J1 bate (F) · J2 bate (K) · J2 anda (setas) · J1 pula (W) · J2 solta especial (O) · vitória diz "JOGADOR 1" | ✅ ×8 |
+| Treino | Sem contagem, relógio ∞ · vida não cai | ✅ ×2 |
+| Todos os lutadores | Os 11 carregam, batem, chutam, soltam poder, rasteira e especial, cada um num cenário, sem erro | ✅ |
+| Celular | Luta roda no celular deitado com os botões de toque | ✅ |
+| **Novo · Tela** | No formato do seu celular (2576×1200), a tela acompanha o aparelho sem esticar · resolução dobrada · HUD da direita acompanha a largura | ✅ ×3 |
+| **Novo · Sombra** | Aparece embaixo dos dois · diminui no pulo · no K.O. o caído usa a sombra do nocaute | ✅ ×3 |
+| **Novo · Cenários** | Escala certa dos lutadores na cozinha, selva, fundo do mar e Nightmare House · sem erro em nenhum dos 4 | ✅ ×8 |
+| Controle de videogame | Código pronto, mas **não testado com controle físico** (o navegador automático não tem controle) | ⚠️ testar em casa |
+| Tecla Ç (J2) | Mapeada pelo código da tecla; se não funcionar no seu teclado, use o Num 3 | ⚠️ testar em casa |
+
+**O que os testes pegaram nesta fase:**
+- Toques muito rápidos de tecla se perdiam quando o jogo rodava devagar. **Era defeito do jogo** e foi corrigido (item 32).
+- A primeira versão da sombra não aparecia na placa de vídeo. Foi refeita com outro método (desenhada a cada quadro).
+- Duas falhas eram do próprio teste: a CPU atacava no meio da checagem, e faltava uma espera depois do especial. As duas foram corrigidas no teste, sem mexer no jogo.
+
+## 4b. Testes do modo online (Fase 20)
+
+Testado com **dois celulares simulados** no Chrome, com tamanhos de tela diferentes e um servidor de salas local. **32 de 32 aprovados**, sem erro nos dois aparelhos.
+
+| Área | Testes | Resultado |
+|---|---|---|
+| Sala | Caixa ONLINE aparece · LUTAR bloqueado sem sala · código de 4 letras · LUTAR bloqueado até o convidado entrar · convidado entra (até com o código em minúsculas) · só o anfitrião começa | ✅ ×7 |
+| Escolhas | Lutador do convidado aparece no anfitrião · fase do anfitrião aparece no convidado · convidado não muda a fase | ✅ ×3 |
+| Luta | Convidado entra junto · recebe a cena · anda · pula · golpe do convidado acerta · golpe do anfitrião acerta · vida igual nos dois · botão ESPECIAL acende no convidado · especial do convidado tira 45 · botão de toque GOLPE funciona | ✅ ×10 |
+| Pausa | Pausar no convidado pausa os dois · continuar retoma | ✅ ×2 |
+| Fim | Vitória no anfitrião · derrota no convidado, sem revanche · revanche leva os dois · cena volta depois da revanche | ✅ ×4 |
+| Saída | Convidado sai e o anfitrião volta ao menu · os dois continuam na sala · nova luta pela mesma sala · se o anfitrião fecha, o convidado é avisado | ✅ ×4 |
+| Erros | Sem erros no anfitrião · sem erros no convidado | ✅ ×2 |
+| **Dois celulares reais no Wi-Fi** | Não dá para testar daqui | ⚠️ testar em casa |
+
+**Achados:** dei a um método da tela do convidado um nome que o motor do jogo já usa (`make`), e por isso o convidado não desenhava nada. Corrigi. Aqui sem placa de vídeo os dois "celulares" rodam a uns 15 quadros por segundo, então os tempos dos testes foram ajustados a isso. Num celular de verdade roda bem mais rápido.
+
+## 5. Seção extra · Galeria dos desenhos
+
+Abre pelo botão **🖼 EXTRA · GALERIA DOS DESENHOS** na tela de abertura e no menu de personagens. Para navegar, toque no desenho e use as setas (na tela ou no teclado) ou deslize o dedo. Esc fecha.
+
+As fotos foram endireitadas e recortadas rente ao papel, sem chão aparecendo, no mesmo padrão do logo da abertura.
+
+| # | Desenho | Tipo |
+|---|---|---|
+| 1 | BLINDMEN | Retrato do lutador novo (destaque) |
+| 2 | THE KITCHEN | Cenário |
+| 3 | THE JUNGLE | Cenário |
+| 4 | UNDER SEA | Cenário |
+| 5 | NIGHTMARE HOUSE | Cenário |
+| 6 | COSMIC SLIME × ROCK | Cena de luta |
+| 7 | BEAST MASTER × ROBOSS | Cena de luta |
+| 8 | NIGHTMARE MAKER × NINJA | Cena de luta |
+| 9 | DR. KABUM × GLADIATOR | Cena de luta (com o "WINER") |
+| 10 | COOKD × MONSTER | Cena de luta |
+| 11 | SUPER FIRE HANDS GO | Ficha completa de personagens |
+| 12 | Personagens · parte 1 | Detalhe da ficha |
+| 13 | Personagens · parte 2 | Detalhe da ficha |
+
+**Para adicionar um desenho novo:** tire a foto de cima, com o papel inteiro aparecendo, e me mande. Eu endireito, recorto e incluo.
+
+---
+
+## 6. Ajustes de balanceamento (valores atuais)
+
+| Item | Valor |
+|---|---|
+| Vida | 200 |
+| Soco / 2º soco | 5 |
+| Chute | 7 a 14 (depende do lutador) |
+| Rasteira | 8 (passa pela defesa) |
+| Poder | 10 |
+| Especial | 45 (`DATA.superDamage`) |
+| Tamanho dos lutadores por cenário | cozinha 1,24 · selva 1,12 · fundo do mar 1,12 · Nightmare House 1,0 (`DATA.stageScale`) |
+| Dano ao defender | 20% |
+| Tempo de round | 60 s (`DATA.roundSecs`) |
+| CPU Fácil / Normal / Difícil | dano ×0,75 / ×1 / ×1,12 · defesa reativa 4% / 16% / 32% |
+
+---
+
+## 6b. Como jogar online
+
+1. Os dois abrem **https://martinsrobi.github.io/super-fire-hands-go/** no celular (cada um no seu) e tocam em **JOGAR**.
+2. No menu, os dois tocam em **🌐 ONLINE**.
+3. Um toca em **CRIAR SALA**. Aparece um código de 4 letras (ex.: `MP6T`).
+4. O outro digita o código e toca em **ENTRAR**.
+5. Cada um escolhe o seu lutador. Quem criou a sala escolhe a fase e toca em **LUTAR ONLINE**.
+
+Os dois precisam de internet só para se conectar. Depois disso a luta passa direto de um celular para o outro (no mesmo Wi-Fi, com atraso mínimo). Se a sala não conectar, crie de novo; o código vale enquanto a tela de quem criou estiver aberta.
+
+## 7. Notas técnicas (para quem for mexer)
+
+- **Estrutura do arquivo:** HTML + CSS → Phaser embutido → `const DATA={…}` (imagens WebP, sons MP3, galeria) → código do jogo.
+- **Tela:** a largura lógica `GW` vai de 960 a 1280 conforme o formato do aparelho; `RES` = 2 em telas de alta densidade (câmera com zoom 2). Tudo que fica fixo na tela usa `this.cx` (centro) e `this.dxR` (deslocamento do lado direito).
+- **Cenários:** `DATA.assets.panorama` tem os 4 cenários empilhados (2172×2896); a ordem está em `DATA.assets.stage_*`.
+- **Lutador novo:** além de entrar em `DATA.profiles`, o id precisa ir para a lista `arts` e ganhar um valor em cada lista indexada por posição: `socket` (chão e ar), `airSpeed`, `stepVertical`, `kickAccent`, os 5 vetores do `kick`, a largura do `ultimate`, o `knock` do `reactHit`, o `w` e o `color` do `contact`, a frequência do `audio.play`, o `moves` e o som `hitN`. O BLINDMEN é o índice 10 e serve de modelo.
+- **Poses usadas:** guard, walk ×4, windup, attack, hit (2º soco), kick, special, block, crouch (aterrissagem e rasteira), low (rasteira), jump, air, recovery, recoil, fall, ko (+ charge no BLINDMEN).
+- **Online:** PeerJS 1.5.4 embutido (WebRTC). O servidor de salas público `0.peerjs.com` só faz a apresentação; a sala se chama `sfhg-<CÓDIGO>`. O anfitrião roda a cena `fight` e envia a lista de objetos da tela (posição, imagem, texto, desenhos) a 30 por segundo, só com o que mudou. O convidado roda a cena `Mirror`, que redesenha esses objetos e envia os comandos. Para testar com um servidor local: `?peer=127.0.0.1:9000`.
+- **Áudio:** música → filtro (Under Sea) → compressor. A tensão de vida baixa muda a velocidade da faixa de batalha.
+
+---
+
+## 8. Cenários novos em alta resolução (quando quiser)
+
+A ampliação por IA deixou os cenários mais nítidos, mas o ideal é gerar de novo no mesmo lugar onde você fez os bonecos. Use estas regras para cada um dos 4:
+
+- **Tamanho:** 3440 × 1240 px (formato bem largo, porque a câmera anda para os lados).
+- **Chão:** plano, ocupando o terço de baixo da imagem, com a linha onde o chão encontra a parede a uns **60% da altura**, que é onde os pés dos lutadores ficam.
+- **Escala:** câmera mais afastada, com os móveis e objetos menores. Uma porta deve ter mais ou menos a altura de 1,5 lutador.
+- **Centro livre:** nada grande no meio da imagem; os elementos marcantes ficam nas laterais e no fundo.
+- **Sem personagens e sem texto**, no mesmo estilo de pintura dos lutadores.
+- **Base:** use os desenhos dele (THE KITCHEN, THE JUNGLE, UNDER SEA, NIGHTMARE HOUSE) como referência.
+
+Quando mandar as imagens, eu encaixo no jogo e reajusto o tamanho dos lutadores em cada cenário.
