@@ -1,7 +1,7 @@
 # SUPER FIRE HANDS GO — Acompanhamento e Backlog
 
 > Jogo de luta 2D feito a partir dos desenhos do sobrinho.
-> **Versão atual:** Fase 20 (`v20.0`) · 18/12/2026 · **Jogar:** https://martinsrobi.github.io/super-fire-hands-go/ · arquivo `Super_Fire_Hands_Go_Phase20.html` (16 MB; offline, exceto o modo online)
+> **Versão atual:** Fase 21 (`v21.0`) · 18/12/2026 · **Jogar:** https://martinsrobi.github.io/super-fire-hands-go/ · arquivo `Super_Fire_Hands_Go_Phase21.html` (17 MB; offline, exceto o modo online)
 > **Repositório:** https://github.com/martinsrobi/super-fire-hands-go
 
 ---
@@ -13,6 +13,7 @@
 | 16 | Base: 10 lutadores, 4 cenários, CPU, combo de 3, especial, treino, toque no celular | Robson |
 | 17 | **BLINDMEN** com a arte definitiva (pose `charge`, `fireHands`, `palmBurst`), botão **SORTEAR** na seleção | Robson |
 | 18 | Impacto, contagem, relógio, HUD do desenho, tela WINER, 2 jogadores, controle de videogame, IA com 3 níveis, sons novos, nomes do desenho, galeria extra, arquivo 3× menor e offline | Claude (base: Fase 17 do Robson) |
+| 21 | **Cenários novos** gerados pelo Robson, um arquivo por cenário; contagem que não libera a luta antes da hora | Robson (arte) + Claude |
 | 20 | **Modo ONLINE**: cada um no seu celular, com código de sala; jogo publicado no GitHub Pages | Claude |
 | 19 | Tela sem esticar no celular, resolução dobrada, cenários ampliados por IA (EDSR), lutadores maiores na cozinha, selva e fundo do mar, sombra no chão, teclas que não se perdem em quadros lentos | Claude |
 
@@ -87,6 +88,9 @@ No celular, os botões de toque controlam o Jogador 1.
 | 41 | Multiplayer só no mesmo aparelho | 20 | **Modo ONLINE**: CRIAR SALA gera um código de 4 letras; o outro digita e ENTRA. Cada um escolhe o lutador; o anfitrião escolhe a fase e começa |
 | 42 | Jogo só como arquivo no celular | 20 | Publicado em https://martinsrobi.github.io/super-fire-hands-go/ (repositório público, com a galeria) |
 | 43 | Pausa, vitória, revanche e saída no online | 20 | Pausa em qualquer celular pausa os dois; telas de vitória e derrota em cada lado; revanche pelo anfitrião; quem sai volta ao menu e o outro é avisado |
+| 45 | Cenários antigos ampliados por IA, com pouco detalhe | 21 | **4 cenários novos** em 2172×724: Kitchen (salão), Jungle (lago e cachoeira), Under Sea (ruínas e raias), Nightmare House (caverna de cristais). Chão amplo e centro livre |
+| 46 | Os 4 cenários numa imagem só (passaria do limite de textura do celular com imagens grandes) | 21 | Cada cenário é uma imagem separada e só o da luta é carregado |
+| 47 | A CPU podia atacar com a contagem ainda no "3" quando o celular demorava a carregar | 21 | A luta só é liberada no instante do "LUTE!"; o relógio mostra 60 durante a contagem |
 | 44 | Queda de conexão | 20 | Sinal de "estou aqui" a cada 2 s; sem sinal por 7 s, os dois voltam ao menu com aviso |
 
 ### 🔜 Próximos (prioridade)
@@ -100,7 +104,8 @@ No celular, os botões de toque controlam o Jogador 1.
 | 37 | Golpe único por personagem (choque de poderes Nightmare × Ninja, desarme do Dr. Kabum, onda do Monster, cipó do Beast Master…) | Código + algumas artes extras |
 | 38 | Pose de vitória própria na tela WINER | Arte `win` de cada lutador |
 | 39 | Menu de som com 3 volumes (música / efeitos / voz) | — |
-| 40 | **Cenários novos em alta resolução** (a ampliação por IA melhora, mas não cria detalhe que não existe) | Gerar as 4 imagens de novo (ver seção 8) |
+| 40 | **Cenários em 4K**: os novos chegaram com 2172×724 (o app pode reduzir imagens enviadas como foto) | Mandar os originais como **arquivo** (anexo de documento), não como foto |
+| 48 | Kitchen: deixar com mais cara de cozinha (fogão, panelas, balcão) | Nova geração do cenário, se quiser |
 
 - Online: controle de videogame também no celular do convidado.
 - Online: medir o atraso (ping) e mostrar na tela.
@@ -156,6 +161,12 @@ Os testes rodaram em navegador automático (Chrome). **Foram 3 rodadas seguidas 
 - Toques muito rápidos de tecla se perdiam quando o jogo rodava devagar. **Era defeito do jogo** e foi corrigido (item 32).
 - A primeira versão da sombra não aparecia na placa de vídeo. Foi refeita com outro método (desenhada a cada quadro).
 - Duas falhas eram do próprio teste: a CPU atacava no meio da checagem, e faltava uma espera depois do especial. As duas foram corrigidas no teste, sem mexer no jogo.
+
+### Fase 21 (cenários novos)
+
+As duas baterias rodaram de novo com os cenários novos: **49 de 49** (jogo) e **32 de 32** (online), sem erros. Os testes pegaram dois defeitos reais, já corrigidos:
+- A luta podia começar com a contagem ainda no "3" quando o aparelho demorava a carregar. Agora ela só começa no "LUTE!" (item 47).
+- O relógio podia mostrar 61 por um instante no "LUTE!". Agora o máximo é 60.
 
 ## 4b. Testes do modo online (Fase 20)
 
