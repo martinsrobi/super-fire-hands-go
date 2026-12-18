@@ -13,6 +13,7 @@
 | 16 | Base: 10 lutadores, 4 cenários, CPU, combo de 3, especial, treino, toque no celular | Robson |
 | 17 | **BLINDMEN** com a arte definitiva (pose `charge`, `fireHands`, `palmBurst`), botão **SORTEAR** na seleção | Robson |
 | 18 | Impacto, contagem, relógio, HUD do desenho, tela WINER, 2 jogadores, controle de videogame, IA com 3 níveis, sons novos, nomes do desenho, galeria extra, arquivo 3× menor e offline | Claude (base: Fase 17 do Robson) |
+| 22 | **Instala como app** (ícone com o logo do sobrinho, abre em tela cheia sem aviso, funciona sem internet); horizonte dos cenários mais baixo | Claude |
 | 21 | **Cenários novos** gerados pelo Robson, um arquivo por cenário; contagem que não libera a luta antes da hora | Robson (arte) + Claude |
 | 20 | **Modo ONLINE**: cada um no seu celular, com código de sala; jogo publicado no GitHub Pages | Claude |
 | 19 | Tela sem esticar no celular, resolução dobrada, cenários ampliados por IA (EDSR), lutadores maiores na cozinha, selva e fundo do mar, sombra no chão, teclas que não se perdem em quadros lentos | Claude |
@@ -92,6 +93,10 @@ No celular, os botões de toque controlam o Jogador 1.
 | 46 | Os 4 cenários numa imagem só (passaria do limite de textura do celular com imagens grandes) | 21 | Cada cenário é uma imagem separada e só o da luta é carregado |
 | 47 | A CPU podia atacar com a contagem ainda no "3" quando o celular demorava a carregar | 21 | A luta só é liberada no instante do "LUTE!"; o relógio mostra 60 durante a contagem |
 | 44 | Queda de conexão | 20 | Sinal de "estou aqui" a cada 2 s; sem sinal por 7 s, os dois voltam ao menu com aviso |
+| 49 | Aviso do Chrome "Para sair da tela cheia..." cobria os botões no início da luta | 22 | **Instalar como app**: aberto pelo ícone, já abre em tela cheia e deitado, sem o aviso. No navegador, a tela cheia é pedida no JOGAR da abertura, então o aviso aparece antes do menu e some antes da luta |
+| 50 | Jogo dependia de internet a cada abertura pelo link | 22 | O app guarda o jogo no celular: depois da 1ª vez, abre mesmo sem internet (o online continua precisando de internet para conectar) |
+| 51 | Sem ícone próprio | 22 | Ícone feito com o **logo desenhado pelo sobrinho** (SUPER em cima, FIRE HANDS GO embaixo, no papel do desenho) |
+| 52 | Horizonte no meio da tela, muito chão vazio | 22 | Cada cenário é encaixado pela própria linha do horizonte, logo acima dos pés dos lutadores; aparece mais cenário (cachoeiras, arcos, ruínas) e menos chão |
 
 ### 🔜 Próximos (prioridade)
 
@@ -168,6 +173,10 @@ As duas baterias rodaram de novo com os cenários novos: **49 de 49** (jogo) e *
 - A luta podia começar com a contagem ainda no "3" quando o aparelho demorava a carregar. Agora ela só começa no "LUTE!" (item 47).
 - O relógio podia mostrar 61 por um instante no "LUTE!". Agora o máximo é 60.
 
+### Fase 22 (app instalável e horizonte)
+
+Todas as baterias de novo: **49 de 49** (jogo), **32 de 32** (online) e **14 de 14** (app), sem erros. A bateria do app confere: manifesto, os 3 ícones, o service worker ativo, o jogo guardado, abrir **sem internet**, a luta começar offline, a tela cheia pedida no JOGAR no navegador e, aberto como app, nenhum pedido de tela cheia (logo, sem aviso) e o botão de instalar escondido.
+
 ## 4b. Testes do modo online (Fase 20)
 
 Testado com **dois celulares simulados** no Chrome, com tamanhos de tela diferentes e um servidor de salas local. **32 de 32 aprovados**, sem erro nos dois aparelhos.
@@ -227,6 +236,14 @@ As fotos foram endireitadas e recortadas rente ao papel, sem chão aparecendo, n
 | CPU Fácil / Normal / Difícil | dano ×0,75 / ×1 / ×1,12 · defesa reativa 4% / 16% / 32% |
 
 ---
+
+## 6a. Como instalar como app (sem o aviso de tela cheia)
+
+1. Abra **https://martinsrobi.github.io/super-fire-hands-go/** no Chrome do celular.
+2. Toque em **📲 INSTALAR COMO APP** na abertura (ou no menu ⋮ do Chrome → **Instalar app** / **Adicionar à tela inicial**).
+3. Abra sempre pelo ícone do logo na tela inicial: já abre deitado, em tela cheia e sem o aviso.
+
+Quando o jogo for atualizado, o app pega a versão nova sozinho na próxima vez que abrir com internet.
 
 ## 6b. Como jogar online
 
