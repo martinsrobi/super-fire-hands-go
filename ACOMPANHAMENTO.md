@@ -13,6 +13,7 @@
 | 16 | Base: 10 lutadores, 4 cenários, CPU, combo de 3, especial, treino, toque no celular | Robson |
 | 17 | **BLINDMEN** com a arte definitiva (pose `charge`, `fireHands`, `palmBurst`), botão **SORTEAR** na seleção | Robson |
 | 18 | Impacto, contagem, relógio, HUD do desenho, tela WINER, 2 jogadores, controle de videogame, IA com 3 níveis, sons novos, nomes do desenho, galeria extra, arquivo 3× menor e offline | Claude (base: Fase 17 do Robson) |
+| 23 | **Modo HISTÓRIA** (5 lutas + chefão), **música própria em cada cenário**, **efeito único no especial de cada lutador** | Claude |
 | 22 | **Instala como app** (ícone com o logo do sobrinho, abre em tela cheia sem aviso, funciona sem internet); horizonte dos cenários mais baixo | Claude |
 | 21 | **Cenários novos** gerados pelo Robson, um arquivo por cenário; contagem que não libera a luta antes da hora | Robson (arte) + Claude |
 | 20 | **Modo ONLINE**: cada um no seu celular, com código de sala; jogo publicado no GitHub Pages | Claude |
@@ -98,6 +99,10 @@ No celular, os botões de toque controlam o Jogador 1.
 | 51 | Sem ícone próprio | 22 | Ícone feito com o **logo desenhado pelo sobrinho** (SUPER em cima, FIRE HANDS GO embaixo, no papel do desenho) |
 | 52 | Horizonte no meio da tela, muito chão vazio | 22 | Cada cenário é encaixado pela própria linha do horizonte, logo acima dos pés dos lutadores; aparece mais cenário (cachoeiras, arcos, ruínas) e menos chão |
 | 53 | CPU fácil demais no Normal e no Difícil | 22 | **Fácil** igual; **Normal** = o antigo Difícil; **Difícil** novo: pensa 2× mais rápido, defende 55% dos golpes, quebra a defesa com rasteira, usa o especial quase sempre, pune quem erra golpe de perto e bate 30% mais forte. Medido com o jogador parado por 12 s: perde 20 de vida no Fácil, 26 no Normal e 53 no Difícil (de 200) |
+| 54 | Uma música só para todas as lutas | 23 | **4 trilhas novas**, compostas e sintetizadas para o jogo (loop sem emenda, ~30 s cada): Nightmare House (ré menor, coral, sinos, bateria pesada), Jungle (tambores, congas, marimba, flauta), Kitchen (banquete animado: tuba, pizzicato, glockenspiel), Under Sea (piano elétrico, bolhas, acordes de sonho). A antiga foi retirada |
+| 55 | No fundo do mar o filtro "abafado" abafava também a música | 23 | Só os efeitos ficam abafados; a música passa limpa |
+| 56 | Especiais diferentes só no visual | 23 | **Cada especial tem um efeito próprio** (só se acertar sem defesa), com o nome na tela e som próprio. Tabela na seção 6c |
+| 57 | Sem modo para jogar sozinho com começo, meio e fim | 23 | **📖 HISTÓRIA**: escolhe o lutador; 5 adversários sorteados (sem repetir) e o **chefão NIGHTMARE MAKER** na Nightmare House (ROCK, se você jogar com o Nightmare). Fácil nas lutas 1–2, Normal nas 3–5, Difícil no chefão. Tela de escada antes de cada luta (vencidos em cinza ✓). Perdeu: tenta a mesma luta. Zerou: tela **CAMPEÃO!** e ⭐ na carta do lutador (fica salva no aparelho) |
 
 ### 🔜 Próximos (prioridade)
 
@@ -106,8 +111,6 @@ No celular, os botões de toque controlam o Jogador 1.
 | 33 | **Narrador com a voz do sobrinho** ("ROUND 1", "LUTE!", "K.O.!", "WINER!", nome de cada lutador) | Gravação dele (celular + Audacity) |
 | 34 | Grito de cada personagem no especial | Gravação |
 | 35 | **X.MAX** jogável (raios, rápido) | Arte das poses |
-| 36 | Uma música por cenário | Músicas (BeepBox ou arquivos livres) |
-| 37 | Golpe único por personagem (choque de poderes Nightmare × Ninja, desarme do Dr. Kabum, onda do Monster, cipó do Beast Master…) | Código + algumas artes extras |
 | 38 | Pose de vitória própria na tela WINER | Arte `win` de cada lutador |
 | 39 | Menu de som com 3 volumes (música / efeitos / voz) | — |
 | 40 | **Cenários em 4K**: os novos chegaram com 2172×724 (o app pode reduzir imagens enviadas como foto) | Mandar os originais como **arquivo** (anexo de documento), não como foto |
@@ -119,13 +122,12 @@ No celular, os botões de toque controlam o Jogador 1.
 ### 📋 Ideias para depois
 
 - Perigos de cenário: estalactite caindo, tubarão passando, facas da cozinha, cipós da selva.
-- Modo Arcade (enfrentar todos) com chefe dos **MYTHS** (vampiro, fantasma, Frankenstein, múmia, lobisomem, caveira).
+- Chefão do modo história ser um dos **MYTHS** (vampiro, fantasma, Frankenstein, múmia, lobisomem, caveira), quando houver arte.
 - MYTHS desbloqueáveis, conquistas e recordes salvos no aparelho.
 - Galeria ligada aos personagens: o desenho original aparece ao lado do lutador.
 - Câmera lenta no golpe final do K.O.
 - Redesenhar o Ninja mais fiel ao desenho (cabelo preto comprido, aura vermelha, kunai).
 - Celular em pé: o jogo fica pequeno no meio da tela; o ideal é mostrar "gire o celular".
-- Instalar como app (PWA) com ícone na tela inicial.
 - Reorganizar os dados para cada personagem ser um bloco único (hoje há ~15 listas por posição, ver seção 7).
 
 ### ❓ Perguntas para o sobrinho
@@ -177,6 +179,15 @@ As duas baterias rodaram de novo com os cenários novos: **49 de 49** (jogo) e *
 ### Fase 22 (app instalável e horizonte)
 
 Todas as baterias de novo: **49 de 49** (jogo), **32 de 32** (online) e **14 de 14** (app), sem erros. A bateria do app confere: manifesto, os 3 ícones, o service worker ativo, o jogo guardado, abrir **sem internet**, a luta começar offline, a tela cheia pedida no JOGAR no navegador e, aberto como app, nenhum pedido de tela cheia (logo, sem aviso) e o botão de instalar escondido.
+
+### Fase 23 (história, músicas e especiais)
+
+**128 checagens, todas passando**: 49 do jogo, 32 do online, 14 do app e **33 novas**. As novas conferem:
+- as 4 trilhas no arquivo e tocando no navegador, cada cenário chamando a sua;
+- o efeito de cada um dos 11 especiais, medido de verdade (dano extra, cura, atordoamento, puxão, empurrão até a parede, teletransporte, barra roubada);
+- a campanha inteira: menu sem adversário e cenário, escada, adversários sem repetir, chefão no Difícil, perder e repetir a luta, vencer as 6, tela CAMPEÃO!, ⭐ salva e a dificuldade voltando à escolhida ao sair.
+
+Os testes pegaram um defeito real, já corrigido: o puxão do Cosmic Slime e as ondas do Monster e do Kabum não moviam o rival, porque a física do lutador desfazia o deslize. Agora a física pausa durante o deslize e volta sincronizada no fim.
 
 ## 4b. Testes do modo online (Fase 20)
 
@@ -246,6 +257,24 @@ As fotos foram endireitadas e recortadas rente ao papel, sem chão aparecendo, n
 
 Quando o jogo for atualizado, o app pega a versão nova sozinho na próxima vez que abrir com internet.
 
+## 6c. Efeito único de cada especial (Fase 23)
+
+| Lutador | Especial | Efeito (se acertar sem defesa) |
+|---|---|---|
+| BLINDMEN | FIRE HANDS | **QUEIMANDO!** 3 queimaduras de 5 em 1,5 s |
+| NINJA | BLAZING PALM | **TELETRANSPORTE!** aparece atrás do rival |
+| NIGHTMARE MAKER | TWIN BLADE | **LÂMINA DUPLA!** segundo corte de 12 |
+| BEAST MASTER | WILD ALLIANCE | **CURA DA MATILHA!** recupera 18 de vida |
+| ROBOSS | VOLT STRIKE | **ATORDOADO!** rival fica parado 1,7 s |
+| DR. KABUM | KABUM! | **EXPLOSÃO!** +8 e empurra o rival |
+| COSMIC SLIME | COSMIC GRAB | **PUXÃO CÓSMICO!** puxa o rival para perto |
+| GLADIADOR | HEAVY CHOP | **GOLPE ESMAGADOR!** +14 (compensa o alcance curto) |
+| KOOCO | KITCHEN SMASH | **ROUBOU O ESPECIAL!** zera a barra do rival e enche a sua |
+| MONSTRO | TIDAL CRUSH | **ONDA GIGANTE!** leva o rival até a parede (+6 na batida) |
+| ROCK | SEISMIC SLAM | **TERREMOTO!** tela tremendo e rival derrubado por 1,1 s |
+
+Os nomes dos efeitos podem ser trocados pelos que o sobrinho inventar.
+
 ## 6b. Como jogar online
 
 1. Os dois abrem **https://martinsrobi.github.io/super-fire-hands-go/** no celular (cada um no seu) e tocam em **JOGAR**.
@@ -280,3 +309,23 @@ A ampliação por IA deixou os cenários mais nítidos, mas o ideal é gerar de 
 - **Base:** use os desenhos dele (THE KITCHEN, THE JUNGLE, UNDER SEA, NIGHTMARE HOUSE) como referência.
 
 Quando mandar as imagens, eu encaixo no jogo e reajusto o tamanho dos lutadores em cada cenário.
+
+## 9. Frases para gravar com o sobrinho
+
+Gravar no gravador do celular ou no WhatsApp e mandar como **arquivo** (+ → arquivo). O microfone de ditado transforma a fala em texto e o som se perde. Pode ser tudo num áudio só, com uma pausa entre as falas. Num lugar quieto, celular a um palmo da boca, falando alto como locutor de fliperama.
+
+**Narrador**
+- [ ] "Round 1" · [ ] "Round 2" · [ ] "Round final"
+- [ ] "3, 2, 1, lute!" (ou "Fight!")
+- [ ] "K.O.!" · [ ] "Winner!" · [ ] "Perfeito!" · [ ] "Tempo esgotado!"
+
+**Modo história**
+- [ ] "Luta 1"… "Luta 5" · [ ] "Chefão final!" · [ ] "Campeão!"
+
+**Nome de cada lutador** (tela de escolha)
+- [ ] BLINDMEN · [ ] NINJA · [ ] NIGHTMARE MAKER · [ ] BEAST MASTER · [ ] ROBOSS · [ ] DR. KABUM · [ ] COSMIC SLIME · [ ] GLADIADOR · [ ] KOOCO · [ ] MONSTRO · [ ] ROCK
+
+**Especiais** (nome + um grito)
+- [ ] "Fire Hands!" · [ ] "Blazing Palm!" · [ ] "Twin Blade!" · [ ] "Wild Alliance!" · [ ] "Volt Strike!" · [ ] "Kabum!" · [ ] "Cosmic Grab!" · [ ] "Heavy Chop!" · [ ] "Kitchen Smash!" · [ ] "Tidal Crush!" · [ ] "Seismic Slam!"
+
+Aqui eu corto cada fala, tiro o ruído, igualo o volume e dou o efeito de locutor.
