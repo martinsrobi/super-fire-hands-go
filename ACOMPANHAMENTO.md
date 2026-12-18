@@ -103,6 +103,7 @@ No celular, os botões de toque controlam o Jogador 1.
 | 55 | No fundo do mar o filtro "abafado" abafava também a música | 23 | Só os efeitos ficam abafados; a música passa limpa |
 | 56 | Especiais diferentes só no visual | 23 | **Cada especial tem um efeito próprio** (só se acertar sem defesa), com o nome na tela e som próprio. Tabela na seção 6c |
 | 57 | Sem modo para jogar sozinho com começo, meio e fim | 23 | **📖 HISTÓRIA**: escolhe o lutador; 5 adversários sorteados (sem repetir) e o **chefão NIGHTMARE MAKER** na Nightmare House (ROCK, se você jogar com o Nightmare). Fácil nas lutas 1–2, Normal nas 3–5, Difícil no chefão. Tela de escada antes de cada luta (vencidos em cinza ✓). Perdeu: tenta a mesma luta. Zerou: tela **CAMPEÃO!** e ⭐ na carta do lutador (fica salva no aparelho) |
+| 58 | Botão da galeria também no menu dos lutadores, apertando a tela | 23 | A galeria fica **só na abertura** (tela do logo) e abre **em tela cheia**; ao fechar, volta para a abertura. O menu ficou mais limpo |
 
 ### 🔜 Próximos (prioridade)
 
