@@ -13,7 +13,7 @@
 | 16 | Base: 10 lutadores, 4 cenários, CPU, combo de 3, especial, treino, toque no celular | Robson |
 | 17 | **BLINDMEN** com a arte definitiva (pose `charge`, `fireHands`, `palmBurst`), botão **SORTEAR** na seleção | Robson |
 | 18 | Impacto, contagem, relógio, HUD do desenho, tela WINER, 2 jogadores, controle de videogame, IA com 3 níveis, sons novos, nomes do desenho, galeria extra, arquivo 3× menor e offline | Claude (base: Fase 17 do Robson) |
-| 24 | **Primeira voz gravada**: a contagem 3, 2, 1, JÁ! | Claude |
+| 24 | **Primeira voz gravada**: contagem 1, 2, 3, JÁ! | Claude |
 | 23 | **Modo HISTÓRIA** (5 lutas + chefão), **música própria em cada cenário**, **efeito único no especial de cada lutador** | Claude |
 | 22 | **Instala como app** (ícone com o logo do sobrinho, abre em tela cheia sem aviso, funciona sem internet); horizonte dos cenários mais baixo | Claude |
 | 21 | **Cenários novos** gerados pelo Robson, um arquivo por cenário; contagem que não libera a luta antes da hora | Robson (arte) + Claude |
@@ -105,7 +105,8 @@ No celular, os botões de toque controlam o Jogador 1.
 | 56 | Especiais diferentes só no visual | 23 | **Cada especial tem um efeito próprio** (só se acertar sem defesa), com o nome na tela e som próprio. Tabela na seção 6c |
 | 57 | Sem modo para jogar sozinho com começo, meio e fim | 23 | **📖 HISTÓRIA**: escolhe o lutador; 5 adversários sorteados (sem repetir) e o **chefão NIGHTMARE MAKER** na Nightmare House (ROCK, se você jogar com o Nightmare). Fácil nas lutas 1–2, Normal nas 3–5, Difícil no chefão. Tela de escada antes de cada luta (vencidos em cinza ✓). Perdeu: tenta a mesma luta. Zerou: tela **CAMPEÃO!** e ⭐ na carta do lutador (fica salva no aparelho) |
 | 58 | Botão da galeria também no menu dos lutadores, apertando a tela | 23 | A galeria fica **só na abertura** (tela do logo) e abre **em tela cheia**; ao fechar, volta para a abertura. O menu ficou mais limpo |
-| 59 | Contagem com bipes | 24 | **Voz gravada** (teste com o filho do Robson): "três", "dois", "um" e "já!" tocam no 3, 2, 1 e LUTE! do início de cada round, também no online. A gravação veio como "um, dois, três, já" (3 s, m4a) e foi cortada em 4 partes, limpa (graves, ruído), comprimida, com o volume igualado e um eco leve de locutor. Sem gravação, volta o bipe |
+| 59 | Contagem com bipes | 24 | **Voz gravada** (teste com o filho do Robson): a contagem do início de cada round passou a ser **1, 2, 3, JÁ!** na tela e na voz, no ritmo em que ele gravou (antes era 3, 2, 1, LUTE!). Toca também no online. A gravação (3 s, m4a) foi cortada em 4 partes, limpa (graves, ruído), comprimida, com o volume igualado e um eco leve de locutor. Sem gravação, volta o bipe |
+| 60 | Online: raramente, erro no celular do convidado ao sair da luta (chegava um quadro depois da tela fechar) | 24 | O convidado ignora quadros que chegam depois que a tela da luta fecha; online 32/32 em 3 rodadas seguidas |
 
 ### 🔜 Próximos (prioridade)
 
@@ -319,7 +320,7 @@ Gravar no gravador do celular ou no WhatsApp e mandar como **arquivo** (+ → ar
 
 **Narrador**
 - [ ] "Round 1" · [ ] "Round 2" · [ ] "Round final"
-- [x] "3, 2, 1, já!" (gravado na Fase 24, teste)
+- [x] "1, 2, 3, já!" (gravado na Fase 24, teste)
 - [ ] "K.O.!" · [ ] "Winner!" · [ ] "Perfeito!" · [ ] "Tempo esgotado!"
 
 **Modo história**
