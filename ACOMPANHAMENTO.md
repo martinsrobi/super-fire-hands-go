@@ -13,7 +13,7 @@
 | 16 | Base: 10 lutadores, 4 cenários, CPU, combo de 3, especial, treino, toque no celular | Robson |
 | 17 | **BLINDMEN** com a arte definitiva (pose `charge`, `fireHands`, `palmBurst`), botão **SORTEAR** na seleção | Robson |
 | 18 | Impacto, contagem, relógio, HUD do desenho, tela WINER, 2 jogadores, controle de videogame, IA com 3 níveis, sons novos, nomes do desenho, galeria extra, arquivo 3× menor e offline | Claude (base: Fase 17 do Robson) |
-| 25 | Online: sala travada depois de conectar, botão SAIR DA SALA, código visível acima do teclado; **vozes no especial do MONSTER ("Água!") e do DR. KABUM (risada)** | Claude |
+| 25 | Online: sala travada depois de conectar, botão SAIR DA SALA, código visível acima do teclado; **vozes no especial do MONSTER ("Água!") e do DR. KABUM (risada), "hihi, perdeu!" para quem perde a partida e risada para quem apanha muito** | Claude |
 | 24 | **Primeira voz gravada**: contagem 1, 2, 3, JÁ! | Claude |
 | 23 | **Modo HISTÓRIA** (5 lutas + chefão), **música própria em cada cenário**, **efeito único no especial de cada lutador** | Claude |
 | 22 | **Instala como app** (ícone com o logo do sobrinho, abre em tela cheia sem aviso, funciona sem internet); horizonte dos cenários mais baixo | Claude |
@@ -111,6 +111,8 @@ No celular, os botões de toque controlam o Jogador 1.
 | 61 | Online: tocar em CRIAR SALA ou ENTRAR depois de conectado derrubava a conexão | 25 | Depois de conectar, CRIAR SALA, ENTRAR e o campo do código ficam **cinzas e travados** nos dois celulares. Para sair de propósito, aparece o botão **SAIR DA SALA**, que avisa o outro jogador e libera os botões de novo |
 | 62 | Online: o teclado cobria o campo do código | 25 | Ao tocar no CÓDIGO, a caixa da sala **sobe para o alto da tela** com letras maiores (o botão SOM some enquanto digita). Com 4 letras o teclado fecha sozinho, mostrando o código inteiro; aí é só tocar em ENTRAR |
 | 63 | Especiais sem voz | 25 | **MONSTER** grita **"Água!"** (voz do sobrinho) e **DR. KABUM** solta uma **risada** (voz da sobrinha) ao começar o especial, por cima do som do poder. Também tocam no online |
+| 64 | Derrota sem graça | 25 | Quem **perde a partida** (a 2ª rodada perdida) ouve **"hihi, perdeu!"**, sorteando entre 2 gravações para variar. Contra a CPU toca só quando você perde; em 2 jogadores e online toca sempre (alguém perdeu) |
+| 65 | Ninguém zoava quem estava apanhando | 25 | **Risada "nihahaha"** quando um lutador apanha muito: 3 golpes seguidos em até 3 s sem revidar, ou 50+ de vida em 3 s (um especial sozinho não basta). Vale para qualquer lutador e lado; espera 9 s para repetir; não toca no Treino |
 
 ### 🔜 Próximos (prioridade)
 
