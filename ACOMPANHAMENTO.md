@@ -13,6 +13,7 @@
 | 16 | Base: 10 lutadores, 4 cenários, CPU, combo de 3, especial, treino, toque no celular | Robson |
 | 17 | **BLINDMEN** com a arte definitiva (pose `charge`, `fireHands`, `palmBurst`), botão **SORTEAR** na seleção | Robson |
 | 18 | Impacto, contagem, relógio, HUD do desenho, tela WINER, 2 jogadores, controle de videogame, IA com 3 níveis, sons novos, nomes do desenho, galeria extra, arquivo 3× menor e offline | Claude (base: Fase 17 do Robson) |
+| 25 | Online: sala travada depois de conectar, botão SAIR DA SALA, código visível acima do teclado; **vozes no especial do MONSTER ("Água!") e do DR. KABUM (risada)** | Claude |
 | 24 | **Primeira voz gravada**: contagem 1, 2, 3, JÁ! | Claude |
 | 23 | **Modo HISTÓRIA** (5 lutas + chefão), **música própria em cada cenário**, **efeito único no especial de cada lutador** | Claude |
 | 22 | **Instala como app** (ícone com o logo do sobrinho, abre em tela cheia sem aviso, funciona sem internet); horizonte dos cenários mais baixo | Claude |
@@ -107,6 +108,9 @@ No celular, os botões de toque controlam o Jogador 1.
 | 58 | Botão da galeria também no menu dos lutadores, apertando a tela | 23 | A galeria fica **só na abertura** (tela do logo) e abre **em tela cheia**; ao fechar, volta para a abertura. O menu ficou mais limpo |
 | 59 | Contagem com bipes | 24 | **Voz gravada** (teste com o filho do Robson): a contagem do início de cada round passou a ser **1, 2, 3, JÁ!** na tela e na voz, no ritmo em que ele gravou (antes era 3, 2, 1, LUTE!). Toca também no online. A gravação (3 s, m4a) foi cortada em 4 partes, limpa (graves, ruído), comprimida, com o volume igualado e um eco leve de locutor. Sem gravação, volta o bipe |
 | 60 | Online: raramente, erro no celular do convidado ao sair da luta (chegava um quadro depois da tela fechar) | 24 | O convidado ignora quadros que chegam depois que a tela da luta fecha; online 32/32 em 3 rodadas seguidas |
+| 61 | Online: tocar em CRIAR SALA ou ENTRAR depois de conectado derrubava a conexão | 25 | Depois de conectar, CRIAR SALA, ENTRAR e o campo do código ficam **cinzas e travados** nos dois celulares. Para sair de propósito, aparece o botão **SAIR DA SALA**, que avisa o outro jogador e libera os botões de novo |
+| 62 | Online: o teclado cobria o campo do código | 25 | Ao tocar no CÓDIGO, a caixa da sala **sobe para o alto da tela** com letras maiores (o botão SOM some enquanto digita). Com 4 letras o teclado fecha sozinho, mostrando o código inteiro; aí é só tocar em ENTRAR |
+| 63 | Especiais sem voz | 25 | **MONSTER** grita **"Água!"** (voz do sobrinho) e **DR. KABUM** solta uma **risada** (voz da sobrinha) ao começar o especial, por cima do som do poder. Também tocam no online |
 
 ### 🔜 Próximos (prioridade)
 
@@ -330,7 +334,7 @@ Gravar no gravador do celular ou no WhatsApp e mandar como **arquivo** (+ → ar
 - [ ] BLINDMEN · [ ] NINJA · [ ] NIGHTMARE MAKER · [ ] BEAST MASTER · [ ] ROBOSS · [ ] DR. KABUM · [ ] COSMIC SLIME · [ ] GLADIADOR · [ ] KOOCO · [ ] MONSTRO · [ ] ROCK
 
 **Especiais** (nome + um grito)
-- [ ] "Fire Hands!" · [ ] "Blazing Palm!" · [ ] "Twin Blade!" · [ ] "Wild Alliance!" · [ ] "Volt Strike!" · [ ] "Kabum!" · [ ] "Cosmic Grab!" · [ ] "Heavy Chop!" · [ ] "Kitchen Smash!" · [ ] "Tidal Crush!" · [ ] "Seismic Slam!"
+- [ ] "Fire Hands!" · [ ] "Blazing Palm!" · [ ] "Twin Blade!" · [ ] "Wild Alliance!" · [ ] "Volt Strike!" · [x] DR. KABUM: risada (sobrinha, Fase 25) · [x] MONSTER: "Água!" (sobrinho, Fase 25) · [ ] "Cosmic Grab!" · [ ] "Heavy Chop!" · [ ] "Kitchen Smash!" · [ ] "Tidal Crush!" · [ ] "Seismic Slam!"
 
 **Golpes de quem bate** (2 ou 3 jeitos de cada, para não repetir)
 - [ ] Soco: "Rá!", "Iá!" · [ ] Chute: "Hiá!" · [ ] Golpe forte: "Háááá!" · [ ] Rasteira: "Toma!"
