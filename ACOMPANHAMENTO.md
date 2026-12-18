@@ -329,4 +329,20 @@ Gravar no gravador do celular ou no WhatsApp e mandar como **arquivo** (+ → ar
 **Especiais** (nome + um grito)
 - [ ] "Fire Hands!" · [ ] "Blazing Palm!" · [ ] "Twin Blade!" · [ ] "Wild Alliance!" · [ ] "Volt Strike!" · [ ] "Kabum!" · [ ] "Cosmic Grab!" · [ ] "Heavy Chop!" · [ ] "Kitchen Smash!" · [ ] "Tidal Crush!" · [ ] "Seismic Slam!"
 
+**Golpes de quem bate** (2 ou 3 jeitos de cada, para não repetir)
+- [ ] Soco: "Rá!", "Iá!" · [ ] Chute: "Hiá!" · [ ] Golpe forte: "Háááá!" · [ ] Rasteira: "Toma!"
+- [ ] Pulo: "Hup!" · [ ] Poder (bola de energia): "Vai!" · [ ] Carregando o especial: "Hmmmmm..." (comprido)
+
+**Quem leva o golpe**
+- [ ] Golpe fraco: "Ai!", "Uh!", "Ugh!" · [ ] Golpe forte: "Aaai!" · [ ] Especial: "Aaaaaah!" (comprido)
+- [ ] Defendeu: "Não passa!" ou "Ha, errou!" · [ ] Caiu no chão: "Ufff!"
+
+**Fim do round**
+- [ ] Perdeu (K.O.): "Nããããão!" · [ ] Vitória: "Eu venci!", "Fácil!", uma risada · [ ] Provocar: "Vem!", "Só isso?"
+
+**Abertura e menu**
+- [ ] "Super Fire Hands Go!" (gritando, na tela do logo) · [ ] "Escolha seu lutador!" · [ ] "Escolha o cenário!"
+
+**Voz de cada lutador** (opcional): uma frase de vitória por lutador. Com efeito, a mesma voz vira várias: grave para MONSTER e ROCK, robótica para ROBOSS, com eco para NIGHTMARE MAKER, borbulhando para COSMIC SLIME.
+
 Aqui eu corto cada fala, tiro o ruído, igualo o volume e dou o efeito de locutor.
