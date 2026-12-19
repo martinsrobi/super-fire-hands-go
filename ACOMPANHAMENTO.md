@@ -13,6 +13,7 @@
 | 16 | Base: 10 lutadores, 4 cenários, CPU, combo de 3, especial, treino, toque no celular | Robson |
 | 17 | **BLINDMEN** com a arte definitiva (pose `charge`, `fireHands`, `palmBurst`), botão **SORTEAR** na seleção | Robson |
 | 18 | Impacto, contagem, relógio, HUD do desenho, tela WINER, 2 jogadores, controle de videogame, IA com 3 níveis, sons novos, nomes do desenho, galeria extra, arquivo 3× menor e offline | Claude (base: Fase 17 do Robson) |
+| 26 | CPU mais forte nos 3 níveis (Difícil bem mais), "hihi, perdeu!" em todo round perdido, sem o "nihahaha", ícone novo do app | Claude |
 | 25 | Online: sala travada depois de conectar, botão SAIR DA SALA, código visível acima do teclado; **vozes no especial do MONSTER ("Água!") e do DR. KABUM (risada), "hihi, perdeu!" para quem perde a partida e risada para quem apanha muito** | Claude |
 | 24 | **Primeira voz gravada**: contagem 1, 2, 3, JÁ! | Claude |
 | 23 | **Modo HISTÓRIA** (5 lutas + chefão), **música própria em cada cenário**, **efeito único no especial de cada lutador** | Claude |
@@ -112,7 +113,10 @@ No celular, os botões de toque controlam o Jogador 1.
 | 62 | Online: o teclado cobria o campo do código | 25 | Ao tocar no CÓDIGO, a caixa da sala **sobe para o alto da tela** com letras maiores (o botão SOM some enquanto digita). Com 4 letras o teclado fecha sozinho, mostrando o código inteiro; aí é só tocar em ENTRAR |
 | 63 | Especiais sem voz | 25 | **MONSTER** grita **"Água!"** (voz do sobrinho) e **DR. KABUM** solta uma **risada** (voz da sobrinha) ao começar o especial, por cima do som do poder. Também tocam no online |
 | 64 | Derrota sem graça | 25 | Quem **perde a partida** (a 2ª rodada perdida) ouve **"hihi, perdeu!"**, sorteando entre 2 gravações para variar. Contra a CPU toca só quando você perde; em 2 jogadores e online toca sempre (alguém perdeu) |
-| 65 | Ninguém zoava quem estava apanhando | 25 | **Risada "nihahaha"** quando um lutador apanha muito: 3 golpes seguidos em até 3 s sem revidar, ou 50+ de vida em 3 s (um especial sozinho não basta). Vale para qualquer lutador e lado; espera 9 s para repetir; não toca no Treino |
+| 65 | Ninguém zoava quem estava apanhando | 25 → **removido na 26** (ficou estranho no meio da luta; outra risada depois) | **Risada "nihahaha"** quando um lutador apanha muito: 3 golpes seguidos em até 3 s sem revidar, ou 50+ de vida em 3 s (um especial sozinho não basta). Vale para qualquer lutador e lado; espera 9 s para repetir; não toca no Treino |
+| 66 | "Hihi, perdeu!" só no fim da partida | 26 | Toca **em todo round perdido**: contra a CPU, sempre que você perde um round; em 2 jogadores e online, quem perde ouve. Se sair o áudio longo no meio da partida, o próximo round espera ele terminar |
+| 67 | Dificuldade ainda fácil ("ganho praticamente todas") | 26 | Medido com um robô agressivo (soco, chute, rasteira, poder e especial), em 15 s de luta; número = vida da CPU menos a do robô, em média: **Fácil −172 → −149**, **Normal −170 → −57**, **Difícil +6 → +56** (CPU vence 5 de 7). O que mudou: pensa mais rápido nos 3 níveis; **defende quando você começa um golpe** e **contra-ataca na recuperação** do seu golpe; pula o poder quando está longe e foge da rasteira; usa mais o especial e a rasteira contra quem defende; no Difícil bate ×1,6 e recebe 85% do dano. A medição mostrou que contra-atacar no meio da sua sequência deixava a CPU mais fraca, então isso foi tirado |
+| 68 | Ícone do app | 26 | Novo ícone: o desenho "SUPER FIRE HANDS GO" que o Robson mandou (192, 512 e versão adaptável do Android) |
 
 ### 🔜 Próximos (prioridade)
 
