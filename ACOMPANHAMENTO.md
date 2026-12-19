@@ -123,6 +123,7 @@ No celular, os botões de toque controlam o Jogador 1.
 | 71 | COSMIC SLIME sem voz no especial | 27 | O especial do **COSMIC SLIME** toca **"Ai, que nojo!"**, gravado por eles, no começo do golpe e também no online |
 | 72 | Vozes do especial curtas | 27 | MONSTER agora grita **"Água! Água!"** e DR. KABUM ri **duas vezes** ("hahaha, hahaha"): a mesma gravação repetida com uma pausa curta, a segunda um pouco mais baixa |
 | 73 | Especial curto para a fala dupla | 27 | O especial do **MONSTER** e do **DR. KABUM** ficou **45% mais longo** (cerca de 2,8 s: carga, disparo e impacto mais lentos). A risada dupla ficou mais colada e 8% mais rápida. O **"Água! Água!"** agora é a **gravação nova**, com ele falando duas vezes |
+| 74 | Música do menu | 27 | **Música nova no menu de escolha** ("Intro1", enviada pelo Robson). A introdução (0 a 2,6 s) toca uma vez; depois o trecho de 2,62 a 15,28 s repete sem parar. A emenda foi escolhida onde as batidas se encaixam e tem meio segundo de mistura, sem pulo. O volume ficou igual ao da música antiga |
 
 ### 🔜 Próximos (prioridade)
 
