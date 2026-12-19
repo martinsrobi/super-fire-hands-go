@@ -120,6 +120,7 @@ No celular, os botões de toque controlam o Jogador 1.
 | 68 | Ícone do app | 26 | Novo ícone: o desenho "SUPER FIRE HANDS GO" que o Robson mandou (192, 512 e versão adaptável do Android) |
 | 69 | Sem botão para voltar do menu dos lutadores para a abertura (onde ficam os desenhos) | 27 | **◀ VOLTAR** no canto de cima do menu leva para a tela de abertura, com o logo e a galeria |
 | 70 | Jogar em grupo | 27 | **🏆 TORNEIO**, cada um no seu celular, até 16 pessoas. Tudo foi testado com 4 celulares simulados (23 checagens). Funciona assim: (1) **Inscrição:** todos digitam o nome (fica guardado no aparelho); um toca em CRIAR TORNEIO e recebe um código de 4 letras; os outros entram com o código. Todos veem a lista de inscritos e escolhem o lutador nas cartas. (2) **Chaves sorteadas** como numa copa (2 a 16 pessoas): se o número não fecha, quem fica sem par **passa direto**, e nunca há chave vazia contra vazia. As fases se chamam OITAVAS, QUARTAS, SEMIFINAL e FINAL. Opção de lutas de 1 round, para o torneio ser mais rápido. (3) **Lutas:** o organizador toca em ▶ COMEÇAR PRÓXIMA LUTA. O cenário é sorteado e o placar mostra os nomes. Só os dois da luta têm controle; os outros veem a luta ao vivo com o selo 👀 ASSISTINDO (o organizador também, se não for a vez dele). (4) **Entre as lutas:** todos voltam para as chaves e podem trocar o lutador pela fileira "SEU LUTADOR". (5) **Quem sai** do torneio perde por **W.O.** e o adversário avança. (6) **Fim:** tela 🏆 CAMPEÃO DO TORNEIO para todos e botão NOVO TORNEIO, com a mesma turma. O celular do organizador roda as lutas, então ele deve ficar com o jogo aberto e na mesma rede |
+| 71 | COSMIC SLIME sem voz no especial | 27 | O especial do **COSMIC SLIME** toca **"Ai, que nojo!"**, gravado por eles, no começo do golpe e também no online |
 
 ### 🔜 Próximos (prioridade)
 
@@ -354,7 +355,7 @@ Gravar no gravador do celular ou no WhatsApp e mandar como **arquivo** (+ → ar
 - [ ] BLINDMEN · [ ] NINJA · [ ] NIGHTMARE MAKER · [ ] BEAST MASTER · [ ] ROBOSS · [ ] DR. KABUM · [ ] COSMIC SLIME · [ ] GLADIADOR · [ ] KOOCO · [ ] MONSTRO · [ ] ROCK
 
 **Especiais** (nome + um grito)
-- [ ] "Fire Hands!" · [ ] "Blazing Palm!" · [ ] "Twin Blade!" · [ ] "Wild Alliance!" · [ ] "Volt Strike!" · [x] DR. KABUM: risada (sobrinha, Fase 25) · [x] MONSTER: "Água!" (sobrinho, Fase 25) · [ ] "Cosmic Grab!" · [ ] "Heavy Chop!" · [ ] "Kitchen Smash!" · [ ] "Tidal Crush!" · [ ] "Seismic Slam!"
+- [ ] "Fire Hands!" · [ ] "Blazing Palm!" · [ ] "Twin Blade!" · [ ] "Wild Alliance!" · [ ] "Volt Strike!" · [x] DR. KABUM: risada (sobrinha, Fase 25) · [x] MONSTER: "Água!" (sobrinho, Fase 25) · [x] COSMIC SLIME: "Ai, que nojo!" (Fase 27) · [ ] "Heavy Chop!" · [ ] "Kitchen Smash!" · [ ] "Tidal Crush!" · [ ] "Seismic Slam!"
 
 **Golpes de quem bate** (2 ou 3 jeitos de cada, para não repetir)
 - [ ] Soco: "Rá!", "Iá!" · [ ] Chute: "Hiá!" · [ ] Golpe forte: "Háááá!" · [ ] Rasteira: "Toma!"
