@@ -13,6 +13,7 @@
 | 16 | Base: 10 lutadores, 4 cenários, CPU, combo de 3, especial, treino, toque no celular | Robson |
 | 17 | **BLINDMEN** com a arte definitiva (pose `charge`, `fireHands`, `palmBurst`), botão **SORTEAR** na seleção | Robson |
 | 18 | Impacto, contagem, relógio, HUD do desenho, tela WINER, 2 jogadores, controle de videogame, IA com 3 níveis, sons novos, nomes do desenho, galeria extra, arquivo 3× menor e offline | Claude (base: Fase 17 do Robson) |
+| 27 | **🏆 TORNEIO online até 16 celulares** (chaves de copa, quem sobra passa direto, todos assistem ao vivo, W.O., campeão) e botão **◀ VOLTAR** do menu para a abertura | Claude |
 | 26 | CPU mais forte nos 3 níveis (Difícil bem mais), "hihi, perdeu!" em todo round perdido, sem o "nihahaha", ícone novo do app | Claude |
 | 25 | Online: sala travada depois de conectar, botão SAIR DA SALA, código visível acima do teclado; **vozes no especial do MONSTER ("Água!") e do DR. KABUM (risada), "hihi, perdeu!" para quem perde a partida e risada para quem apanha muito** | Claude |
 | 24 | **Primeira voz gravada**: contagem 1, 2, 3, JÁ! | Claude |
@@ -117,6 +118,8 @@ No celular, os botões de toque controlam o Jogador 1.
 | 66 | "Hihi, perdeu!" só no fim da partida | 26 | Toca **em todo round perdido**: contra a CPU, sempre que você perde um round; em 2 jogadores e online, quem perde ouve. Se sair o áudio longo no meio da partida, o próximo round espera ele terminar |
 | 67 | Dificuldade ainda fácil ("ganho praticamente todas") | 26 | Medido com um robô agressivo (soco, chute, rasteira, poder e especial), em 15 s de luta; número = vida da CPU menos a do robô, em média: **Fácil −172 → −149**, **Normal −170 → −57**, **Difícil +6 → +56** (CPU vence 5 de 7). O que mudou: pensa mais rápido nos 3 níveis; **defende quando você começa um golpe** e **contra-ataca na recuperação** do seu golpe; pula o poder quando está longe e foge da rasteira; usa mais o especial e a rasteira contra quem defende; no Difícil bate ×1,6 e recebe 85% do dano. A medição mostrou que contra-atacar no meio da sua sequência deixava a CPU mais fraca, então isso foi tirado |
 | 68 | Ícone do app | 26 | Novo ícone: o desenho "SUPER FIRE HANDS GO" que o Robson mandou (192, 512 e versão adaptável do Android) |
+| 69 | Sem botão para voltar do menu dos lutadores para a abertura (onde ficam os desenhos) | 27 | **◀ VOLTAR** no canto de cima do menu leva para a tela de abertura, com o logo e a galeria |
+| 70 | Jogar em grupo | 27 | **🏆 TORNEIO**, cada um no seu celular, até 16 pessoas. Tudo foi testado com 4 celulares simulados (23 checagens). Funciona assim: (1) **Inscrição:** todos digitam o nome (fica guardado no aparelho); um toca em CRIAR TORNEIO e recebe um código de 4 letras; os outros entram com o código. Todos veem a lista de inscritos e escolhem o lutador nas cartas. (2) **Chaves sorteadas** como numa copa (2 a 16 pessoas): se o número não fecha, quem fica sem par **passa direto**, e nunca há chave vazia contra vazia. As fases se chamam OITAVAS, QUARTAS, SEMIFINAL e FINAL. Opção de lutas de 1 round, para o torneio ser mais rápido. (3) **Lutas:** o organizador toca em ▶ COMEÇAR PRÓXIMA LUTA. O cenário é sorteado e o placar mostra os nomes. Só os dois da luta têm controle; os outros veem a luta ao vivo com o selo 👀 ASSISTINDO (o organizador também, se não for a vez dele). (4) **Entre as lutas:** todos voltam para as chaves e podem trocar o lutador pela fileira "SEU LUTADOR". (5) **Quem sai** do torneio perde por **W.O.** e o adversário avança. (6) **Fim:** tela 🏆 CAMPEÃO DO TORNEIO para todos e botão NOVO TORNEIO, com a mesma turma. O celular do organizador roda as lutas, então ele deve ficar com o jogo aberto e na mesma rede |
 
 ### 🔜 Próximos (prioridade)
 
@@ -288,6 +291,17 @@ Quando o jogo for atualizado, o app pega a versão nova sozinho na próxima vez 
 | ROCK | SEISMIC SLAM | **TERREMOTO!** tela tremendo e rival derrubado por 1,1 s |
 
 Os nomes dos efeitos podem ser trocados pelos que o sobrinho inventar.
+
+## 6d. Como fazer um torneio (Fase 27)
+
+1. Todos abrem o jogo, tocam em JOGAR e escolhem **🏆 TORNEIO**.
+2. Cada um digita o **nome**. O organizador toca em **CRIAR TORNEIO** e passa o código de 4 letras.
+3. Os outros digitam o **código** e tocam em **ENTRAR** (até 16 pessoas). Cada um escolhe o lutador nas cartas.
+4. O organizador toca em **COMEÇAR TORNEIO**. As chaves aparecem para todos.
+5. A cada luta, o organizador toca em **▶ COMEÇAR PRÓXIMA LUTA**. Os dois da vez lutam e o resto assiste.
+6. No fim aparece o **CAMPEÃO** e o organizador pode começar um **NOVO TORNEIO**.
+
+Dica: o celular do organizador roda as lutas e transmite para todos. É melhor usar o aparelho mais novo, carregando e no Wi-Fi.
 
 ## 6b. Como jogar online
 
