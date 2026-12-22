@@ -13,6 +13,8 @@
 | 16 | Base: 10 lutadores, 4 cenários, CPU, combo de 3, especial, treino, toque no celular | Robson |
 | 17 | **BLINDMEN** com a arte definitiva (pose `charge`, `fireHands`, `palmBurst`), botão **SORTEAR** na seleção | Robson |
 | 18 | Impacto, contagem, relógio, HUD do desenho, tela WINER, 2 jogadores, controle de videogame, IA com 3 níveis, sons novos, nomes do desenho, galeria extra, arquivo 3× menor e offline | Claude (base: Fase 17 do Robson) |
+| 33 | Revisão da Fase 32 do Robson: **resolução acompanha a tela** (até 1440), **online voltou a funcionar** (mensagens grandes divididas), cenário seguro em celular com limite de textura 2048, cipós em WebP | Claude |
+| 32 | (Robson) Cenários em alta resolução (QHD) com cenário vivo (morcegos e vultos na caverna, vapor e brasas na cozinha, jacaré na selva, polvo nadando no mar), Beast Master com **CHICOTE DE CIPÓ** e balanço no cipó, novo acerto no ar, placar reposicionado | Robson |
 | 27 | **🏆 TORNEIO online até 16 celulares** (chaves de copa, quem sobra passa direto, todos assistem ao vivo, W.O., campeão) e botão **◀ VOLTAR** do menu para a abertura | Claude |
 | 26 | CPU mais forte nos 3 níveis (Difícil bem mais), "hihi, perdeu!" em todo round perdido, sem o "nihahaha", ícone novo do app | Claude |
 | 25 | Online: sala travada depois de conectar, botão SAIR DA SALA, código visível acima do teclado; **vozes no especial do MONSTER ("Água!") e do DR. KABUM (risada), "hihi, perdeu!" para quem perde a partida e risada para quem apanha muito** | Claude |
@@ -124,6 +126,10 @@ No celular, os botões de toque controlam o Jogador 1.
 | 72 | Vozes do especial curtas | 27 | MONSTER agora grita **"Água! Água!"** e DR. KABUM ri **duas vezes** ("hahaha, hahaha"): a mesma gravação repetida com uma pausa curta, a segunda um pouco mais baixa |
 | 73 | Especial curto para a fala dupla | 27 | O especial do **MONSTER** e do **DR. KABUM** ficou **45% mais longo** (cerca de 2,8 s: carga, disparo e impacto mais lentos). A risada dupla ficou mais colada e 8% mais rápida. O **"Água! Água!"** agora é a **gravação nova**, com ele falando duas vezes |
 | 74 | Música do menu | 27 | **Música nova no menu de escolha** ("Intro1", enviada pelo Robson). A introdução (0 a 2,6 s) toca uma vez; depois o trecho de 2,62 a 15,28 s repete sem parar. A emenda foi escolhida onde as batidas se encaixam e tem meio segundo de mistura, sem pulo. O volume ficou igual ao da música antiga |
+| 75 | Fase 32: **online e torneio caíam ao começar a luta** ("O outro jogador saiu da sala") | 33 | Com o cenário vivo e o cipó, o primeiro quadro da luta passou de 16 KB, o limite do canal JSON do PeerJS, e a conexão era derrubada (erro *message-too-big*). Agora qualquer mensagem grande é dividida em pedaços de 7 KB e remontada do outro lado. Online 32/32 e torneio 23/23 |
+| 76 | Fase 32: jogo mais pesado (resolução fixa de 1440 px em qualquer celular) | 33 | A resolução agora **acompanha a tela do aparelho**, com teto de 1440. No celular do Robson (1200 px de altura) desenha 1200, sem perder nitidez e com 30% menos pontos que antes; celulares menores ficam bem mais leves. Medido no computador de testes (sem placa de vídeo): **5,2 → 9,2 quadros por segundo**, e a luta começa mais rápido |
+| 77 | Cenários de 2560 px podiam ficar pretos em celulares com limite de textura 2048 | 33 | Se o aparelho não aceita o tamanho, o jogo reduz o cenário sozinho antes de montar. Testado simulando o limite de 2048 |
+| 78 | Quadros do cipó em PNG | 33 | Convertidos para WebP com transparência: 525 KB → 149 KB |
 
 ### 🔜 Próximos (prioridade)
 
@@ -209,6 +215,12 @@ Todas as baterias de novo: **49 de 49** (jogo), **32 de 32** (online) e **14 de 
 - a campanha inteira: menu sem adversário e cenário, escada, adversários sem repetir, chefão no Difícil, perder e repetir a luta, vencer as 6, tela CAMPEÃO!, ⭐ salva e a dificuldade voltando à escolhida ao sair.
 
 Os testes pegaram um defeito real, já corrigido: o puxão do Cosmic Slime e as ondas do Monster e do Kabum não moviam o rival, porque a física do lutador desfazia o deslize. Agora a física pausa durante o deslize e volta sincronizada no fim.
+
+### Fase 33 (revisão da Fase 32)
+
+**Todas as baterias passando**: 49 do jogo, 32 do online, 16 da sala e das vozes, 33 dos especiais, 23 do torneio, 14 do app, 12 das falas de derrota, 4 da contagem, 4 da música do menu e **12 novas**. As novas conferem a resolução para telas de 540, 1080 e 2160 px, o celular com limite de textura 2048, o chicote e o balanço do cipó, o jacaré e o polvo.
+
+Os testes que esperavam valores antigos foram atualizados para as escolhas da Fase 32: resolução e escala da cozinha (1,12).
 
 ## 4b. Testes do modo online (Fase 20)
 
