@@ -13,6 +13,7 @@
 | 16 | Base: 10 lutadores, 4 cenários, CPU, combo de 3, especial, treino, toque no celular | Robson |
 | 17 | **BLINDMEN** com a arte definitiva (pose `charge`, `fireHands`, `palmBurst`), botão **SORTEAR** na seleção | Robson |
 | 18 | Impacto, contagem, relógio, HUD do desenho, tela WINER, 2 jogadores, controle de videogame, IA com 3 níveis, sons novos, nomes do desenho, galeria extra, arquivo 3× menor e offline | Claude (base: Fase 17 do Robson) |
+| 34 | **Música nova no menu** ("Menu", 30 s, feita para repetir) | Claude |
 | 33 | Revisão da Fase 32 do Robson: **resolução acompanha a tela** (até 1440), **online voltou a funcionar** (mensagens grandes divididas), cenário seguro em celular com limite de textura 2048, cipós em WebP | Claude |
 | 32 | (Robson) Cenários em alta resolução (QHD) com cenário vivo (morcegos e vultos na caverna, vapor e brasas na cozinha, jacaré na selva, polvo nadando no mar), Beast Master com **CHICOTE DE CIPÓ** e balanço no cipó, novo acerto no ar, placar reposicionado | Robson |
 | 27 | **🏆 TORNEIO online até 16 celulares** (chaves de copa, quem sobra passa direto, todos assistem ao vivo, W.O., campeão) e botão **◀ VOLTAR** do menu para a abertura | Claude |
@@ -130,6 +131,7 @@ No celular, os botões de toque controlam o Jogador 1.
 | 76 | Fase 32: jogo mais pesado (resolução fixa de 1440 px em qualquer celular) | 33 | A resolução agora **acompanha a tela do aparelho**, com teto de 1440. No celular do Robson (1200 px de altura) desenha 1200, sem perder nitidez e com 30% menos pontos que antes; celulares menores ficam bem mais leves. Medido no computador de testes (sem placa de vídeo): **5,2 → 9,2 quadros por segundo**, e a luta começa mais rápido |
 | 77 | Cenários de 2560 px podiam ficar pretos em celulares com limite de textura 2048 | 33 | Se o aparelho não aceita o tamanho, o jogo reduz o cenário sozinho antes de montar. Testado simulando o limite de 2048 |
 | 78 | Quadros do cipó em PNG | 33 | Convertidos para WebP com transparência: 525 KB → 149 KB |
+| 79 | Música do menu ainda era a gravação de teste | 34 | Entrou a música **"Menu"** enviada pelo Robson. Ela foi feita para repetir (32 batidas em 30 s, emenda limpa do fim no começo), então o loop é a **faixa inteira**, de 0 a 30 s, sem cortes nem mistura. Estéreo, 160 kbps, volume igualado ao das outras músicas (−13 LUFS) |
 
 ### 🔜 Próximos (prioridade)
 
