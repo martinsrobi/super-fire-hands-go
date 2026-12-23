@@ -13,6 +13,7 @@
 | 16 | Base: 10 lutadores, 4 cenários, CPU, combo de 3, especial, treino, toque no celular | Robson |
 | 17 | **BLINDMEN** com a arte definitiva (pose `charge`, `fireHands`, `palmBurst`), botão **SORTEAR** na seleção | Robson |
 | 18 | Impacto, contagem, relógio, HUD do desenho, tela WINER, 2 jogadores, controle de videogame, IA com 3 níveis, sons novos, nomes do desenho, galeria extra, arquivo 3× menor e offline | Claude (base: Fase 17 do Robson) |
+| 35 | Lutadores e o **"já" sincronizados**; **fundo do mar com som de água sem perder volume** | Claude |
 | 34 | **Música nova no menu** ("Menu", 30 s, feita para repetir) | Claude |
 | 33 | Revisão da Fase 32 do Robson: **resolução acompanha a tela** (até 1440), **online voltou a funcionar** (mensagens grandes divididas), cenário seguro em celular com limite de textura 2048, cipós em WebP | Claude |
 | 32 | (Robson) Cenários em alta resolução (QHD) com cenário vivo (morcegos e vultos na caverna, vapor e brasas na cozinha, jacaré na selva, polvo nadando no mar), Beast Master com **CHICOTE DE CIPÓ** e balanço no cipó, novo acerto no ar, placar reposicionado | Robson |
@@ -132,6 +133,8 @@ No celular, os botões de toque controlam o Jogador 1.
 | 77 | Cenários de 2560 px podiam ficar pretos em celulares com limite de textura 2048 | 33 | Se o aparelho não aceita o tamanho, o jogo reduz o cenário sozinho antes de montar. Testado simulando o limite de 2048 |
 | 78 | Quadros do cipó em PNG | 33 | Convertidos para WebP com transparência: 525 KB → 149 KB |
 | 79 | Música do menu ainda era a gravação de teste | 34 | Entrou a música **"Menu"** enviada pelo Robson. Ela foi feita para repetir (32 batidas em 30 s, emenda limpa do fim no começo), então o loop é a **faixa inteira**, de 0 a 30 s, sem cortes nem mistura. Estéreo, 160 kbps, volume igualado ao das outras músicas (−13 LUFS) |
+| 80 | Parecia que os lutadores começavam no "3", e não no "já" | 35 | Eles já ficavam parados até o JÁ! (medido: ninguém se mexe antes, mesmo segurando andar), mas a gravação tem um "jjjjá" comprido: 0,4 s de "jjj" antes do "á". O "JÁ!" aparecia e eles andavam enquanto a voz ainda estava no "jjj". Agora o "jjj" ficou mais curto (~0,2 s) e a voz começa 0,36 s antes do JÁ!, de modo que o **"á" cai junto com o JÁ! e com o primeiro passo** (medido: 27 ms de diferença). Também no online |
+| 81 | No fundo do mar o som ficava abafado e baixo (3,6 dB abaixo dos outros cenários) | 35 | Antes era um filtro que cortava tudo acima de 1150 Hz. Agora a sensação de água vem de: agudos só um pouco mais baixos (−6 dB acima de 2,8 kHz, golpes e vozes continuam claros), graves reforçados (+3 dB, "pressão" da água), uma **ondulação líquida** leve, um **eco curto de tanque** e **bolhinhas** nos golpes, quedas e defesas. O volume fica empatado com os outros cenários (0,1 dB de diferença). A música não passa pelo efeito. O eco e a ondulação só ficam ligados na luta no fundo do mar |
 
 ### 🔜 Próximos (prioridade)
 
