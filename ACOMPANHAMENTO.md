@@ -13,6 +13,7 @@
 | 16 | Base: 10 lutadores, 4 cenários, CPU, combo de 3, especial, treino, toque no celular | Robson |
 | 17 | **BLINDMEN** com a arte definitiva (pose `charge`, `fireHands`, `palmBurst`), botão **SORTEAR** na seleção | Robson |
 | 18 | Impacto, contagem, relógio, HUD do desenho, tela WINER, 2 jogadores, controle de videogame, IA com 3 níveis, sons novos, nomes do desenho, galeria extra, arquivo 3× menor e offline | Claude (base: Fase 17 do Robson) |
+| 41 | Faixa de cima (barras de vida) **meio transparente** de novo: mostra o cenário atrás e some suave embaixo, sem linha; "ESPECIAL" com contorno para ler em cenário claro | Claude |
 | 40 | **Abre no iPad/iPhone como app da tela inicial**: o site agora carrega as imagens e sons em arquivos separados (página de 1,4 MB em vez de 31 MB), com tela de "CARREGANDO…" e modo sem internet guardando arquivo por arquivo. No iPad/iPhone a tela vai até 1080 linhas e o fundo até 2048 px, para caber na memória | Claude |
 | 39 | Polvo passa **atrás** do templo e das colunas da direita no fundo do mar (recorte do recife refeito para o fundo novo) | Claude |
 | 38 | **Fundo do mar vivo** (Robson): polvo novo animado (96 quadros), águas-vivas e cardumes, recife na frente dos lutadores, sombra azul no chão e novo fundo do mar. Testado por Claude: tudo passou, inclusive no online | Robson + Claude |
