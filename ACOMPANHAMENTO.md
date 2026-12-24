@@ -13,6 +13,7 @@
 | 16 | Base: 10 lutadores, 4 cenários, CPU, combo de 3, especial, treino, toque no celular | Robson |
 | 17 | **BLINDMEN** com a arte definitiva (pose `charge`, `fireHands`, `palmBurst`), botão **SORTEAR** na seleção | Robson |
 | 18 | Impacto, contagem, relógio, HUD do desenho, tela WINER, 2 jogadores, controle de videogame, IA com 3 níveis, sons novos, nomes do desenho, galeria extra, arquivo 3× menor e offline | Claude (base: Fase 17 do Robson) |
+| 38 | **Fundo do mar vivo** (Robson): polvo novo animado (96 quadros), águas-vivas e cardumes, recife na frente dos lutadores, sombra azul no chão e novo fundo do mar. Testado por Claude: tudo passou, inclusive no online | Robson + Claude |
 | 35 | Lutadores e o **"já" sincronizados**; **fundo do mar com som de água sem perder volume** | Claude |
 | 34 | **Música nova no menu** ("Menu", 30 s, feita para repetir) | Claude |
 | 33 | Revisão da Fase 32 do Robson: **resolução acompanha a tela** (até 1440), **online voltou a funcionar** (mensagens grandes divididas), cenário seguro em celular com limite de textura 2048, cipós em WebP | Claude |
@@ -135,6 +136,7 @@ No celular, os botões de toque controlam o Jogador 1.
 | 79 | Música do menu ainda era a gravação de teste | 34 | Entrou a música **"Menu"** enviada pelo Robson. Ela foi feita para repetir (32 batidas em 30 s, emenda limpa do fim no começo), então o loop é a **faixa inteira**, de 0 a 30 s, sem cortes nem mistura. Estéreo, 160 kbps, volume igualado ao das outras músicas (−13 LUFS) |
 | 80 | Parecia que os lutadores começavam no "3", e não no "já" | 35 | Eles já ficavam parados até o JÁ! (medido: ninguém se mexe antes, mesmo segurando andar), mas a gravação tem um "jjjjá" comprido: 0,4 s de "jjj" antes do "á". O "JÁ!" aparecia e eles andavam enquanto a voz ainda estava no "jjj". Agora o "jjj" ficou mais curto (~0,2 s) e a voz começa 0,36 s antes do JÁ!, de modo que o **"á" cai junto com o JÁ! e com o primeiro passo** (medido: 27 ms de diferença). Também no online |
 | 81 | No fundo do mar o som ficava abafado e baixo (3,6 dB abaixo dos outros cenários) | 35 | Antes era um filtro que cortava tudo acima de 1150 Hz. Agora a sensação de água vem de: agudos só um pouco mais baixos (−6 dB acima de 2,8 kHz, golpes e vozes continuam claros), graves reforçados (+3 dB, "pressão" da água), uma **ondulação líquida** leve, um **eco curto de tanque** e **bolhinhas** nos golpes, quedas e defesas. O volume fica empatado com os outros cenários (0,1 dB de diferença). A música não passa pelo efeito. O eco e a ondulação só ficam ligados na luta no fundo do mar |
+| 82 | Conferir o fundo do mar novo (Fase 38) no celular e no online | 38 | Polvo nada e troca de quadro, 6 criaturas animadas, recife na frente e sombra azul nos dois lutadores. No online, o celular convidado mostra tudo, sem textura faltando e sem cair a conexão. Fluidez igual à Fase 35 no fundo do mar (8,7 FPS no teste sem placa de vídeo); a luta abre 0,3 s mais devagar por causa do recife. As folhas de animação têm até 1920 px, dentro do limite dos celulares |
 
 ### 🔜 Próximos (prioridade)
 
