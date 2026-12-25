@@ -1,7 +1,7 @@
 // Super Fire Hands Go — guarda o jogo para abrir sem internet.
 // A página sempre tenta a versão nova primeiro. Imagens e sons (assets/) têm nome único por conteúdo:
 // vêm da cópia guardada e só são baixados uma vez, um de cada vez, para não pesar na memória do iPad/iPhone.
-const CACHE = 'sfhg-v44';
+const CACHE = 'sfhg-v48';
 const FILES = ['./', './manifest.webmanifest', './icon-192.png', './icon-512.png', './icon-maskable-512.png'];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES)).then(() => self.skipWaiting()));
