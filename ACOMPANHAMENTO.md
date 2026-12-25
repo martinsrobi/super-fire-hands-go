@@ -13,6 +13,7 @@
 | 16 | Base: 10 lutadores, 4 cenários, CPU, combo de 3, especial, treino, toque no celular | Robson |
 | 17 | **BLINDMEN** com a arte definitiva (pose `charge`, `fireHands`, `palmBurst`), botão **SORTEAR** na seleção | Robson |
 | 18 | Impacto, contagem, relógio, HUD do desenho, tela WINER, 2 jogadores, controle de videogame, IA com 3 níveis, sons novos, nomes do desenho, galeria extra, arquivo 3× menor e offline | Claude (base: Fase 17 do Robson) |
+| 44 | **Opção em húngaro** (botão 🇭🇺 MAGYAR na abertura e no menu, e o jogo lembra a escolha). **Pulo mais alto** para passar por cima do PODER. **Treino removido.** O quadro do jogador fica azul e o do adversário vermelho, iguais às cartas. Kooco agora se chama **KOOCD** | Claude |
 | 43 | Em cima da Fase 42 do Robson (botões novos, controle de arrastar e DEFESA). **Fundo inteiro no iPhone** de novo. **Sem 2 jogadores no mesmo celular.** **Online:** o anfitrião só começa depois que o convidado escolhe o lutador e toca em SEGUIR, e isso vale de novo a cada volta ao menu ou troca de lutador. **PODER com barra azul própria**: enche em uns 3,5 s e o botão fica apagado enquanto carrega, valendo também para a CPU e no online | Robson + Claude |
 | 42 | Botões novos: arrastar para mover, pular e agachar, e botão de DEFESA | Robson |
 | 41 | Faixa de cima (barras de vida) **meio transparente** de novo: mostra o cenário atrás e some suave embaixo, sem linha; "ESPECIAL" com contorno para ler em cenário claro | Claude |
@@ -148,6 +149,11 @@ No celular, os botões de toque controlam o Jogador 1.
 | 86 | Tirar 2 jogadores no mesmo celular | 43 | Saiu do menu. O online e o torneio continuam |
 | 87 | Online: esperar o convidado escolher o lutador | 43 | Até o convidado tocar em SEGUIR, o botão do anfitrião fica cinza com "ESPERANDO O CONVIDADO ESCOLHER…". Se o convidado trocar de lutador ou os dois voltarem ao menu, ele precisa tocar em SEGUIR de novo |
 | 88 | O PODER saía sem parar | 43 | O PODER ganhou uma barra azul fina embaixo da barra do ESPECIAL. Ela esvazia a cada poder e enche sozinha em uns 3,5 s; o tempo pode ser trocado em `DATA.powerCharge`. Enquanto carrega, o botão fica apagado e vai enchendo de azul. Vale para o jogador, a CPU e o convidado no online. O ESPECIAL continua com a barra dele |
+| 89 | Tirar o Treino (especial sempre cheio) | 44 | A opção saiu do menu |
+| 90 | Cor do jogador 1 igual à do personagem escolhido | 44 | O quadro do JOGADOR fica azul, como a carta escolhida, e o do ADVERSÁRIO fica vermelho. O quadro da vez fica aceso e o outro mais apagado |
+| 91 | Opção em húngaro para o sobrinho jogar com os amigos | 44 | Botão 🇭🇺 MAGYAR / 🇧🇷 PORTUGUÊS na abertura e no menu, e o jogo lembra a escolha. Traduz menu, online, torneio, história, galeria, botões da luta e textos da luta: MENET 1, RAJTA!, GYŐZELEM e os nomes dos golpes. As vozes gravadas continuam em português. Nomes dos lutadores e dos cenários não mudam. Os textos ficam em `hu.py` / `I18N`: para corrigir uma palavra, é só trocar ali |
+| 92 | Ninja não conseguia pular por cima do poder | 44 | Medido: todos pulavam a mesma altura (192 px), e os poderes do Nightmare e do Kooco passam a uns 150 px do chão. Pulando para frente, contra o Nightmare, só dava para desviar pulando no mesmo instante. O pulo agora vai a 228 px para todos (`DATA.jumpHeight`), e a câmera sobe um pouco mais no alto do pulo. Pulando para frente, a janela para desviar dos poderes altos (Nightmare, KOOCD, Blindmen) ficou uns 4 vezes maior; o lutador ainda precisa pular logo que o outro solta o poder |
+| 93 | Nome do Kooco | 44 | Agora aparece como KOOCD. Na galeria, o desenho continua com a legenda "COOKD × MONSTER", como está no desenho |
 
 ### 🔜 Próximos (prioridade)
 
