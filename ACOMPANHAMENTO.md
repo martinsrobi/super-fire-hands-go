@@ -173,6 +173,12 @@ No celular, os botões de toque controlam o Jogador 1.
 | 105 | Janela do online confusa (o sobrinho criava a sala e depois tentava entrar com o código) | 50 | A janela agora vai em passos. Primeiro só aparecem dois botões grandes: 🏠 CRIAR SALA e 🔑 ENTRAR NA SALA DO AMIGO. Quem cria vê só o código grande, 📲 CONVIDAR PELO WHATSAPP e CANCELAR, sem nenhum campo para digitar código. Quem vai entrar vê só o campo do código, ENTRAR e VOLTAR. Se errar o código, continua no mesmo passo com o aviso. Conectado, a janela fecha; tocando em ONLINE de novo aparece SAIR DA SALA |
 | 106 | Convidar quem está em outra casa | 50 | O botão 📲 CONVIDAR PELO WHATSAPP abre o compartilhar do celular (WhatsApp ou outro) com a mensagem e um link do site com o código da sala (`?sala=CÓDIGO`). Quem abre o link vê "Você foi convidado para a sala …" na abertura; ao tocar em JOGAR, o jogo vai sozinho para o online e entra na sala. No Android, se o jogo foi instalado pelo Chrome, o link costuma abrir direto no app. Senão, abre no Chrome e funciona igual |
 | 107 | Escrever WINNER certo | 51 | A tela de vitória mostrava "WINER!" e agora mostra "WINNER!". Na galeria, a legenda do desenho do Dr. Kabum × Gladiator continua "WINER!", como está escrito no desenho |
+| 108 | Online não conectava no mesmo Wi-Fi (isolamento do roteador) | Retransmissão TURN (Metered) + taxa de envio menor quando retransmitido | ✅ |
+| 109 | Sem saber por que não conecta | Botão 🔍 TESTAR CONEXÃO e diagnóstico automático na falha (navegador bloqueando, sem internet, retransmissão) | ✅ |
+| 110 | Queda de conexão ao trocar de app | Reconexão automática do celular ao voltar | ✅ |
+| 111 | Torneio confuso para crianças | Janela passo a passo: CRIAR ou ENTRAR, convite no WhatsApp, entra sozinho pelo link | ✅ |
+| 112 | Sobrinho saía sem querer | Pergunta "Sair?" com NÃO, FICAR / SIM, SAIR | ✅ |
+| 113 | Torneio com 3–7 pessoas (todos contra todos / grupos) e SAIR na tela das chaves | Próxima fase (53) | ⏳ |
 
 ### 🔜 Próximos (prioridade)
 
