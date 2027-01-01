@@ -13,6 +13,8 @@
 | 16 | Base: 10 lutadores, 4 cenários, CPU, combo de 3, especial, treino, toque no celular | Robson |
 | 17 | **BLINDMEN** com a arte definitiva (pose `charge`, `fireHands`, `palmBurst`), botão **SORTEAR** na seleção | Robson |
 | 18 | Impacto, contagem, relógio, HUD do desenho, tela WINER, 2 jogadores, controle de videogame, IA com 3 níveis, sons novos, nomes do desenho, galeria extra, arquivo 3× menor e offline | Claude (base: Fase 17 do Robson) |
+| 53 | **Saber quem é quem**: rosto do lutador ao lado da barra de vida, com o nome dele; ▼ VOCÊ em cima do seu boneco (cada celular vê o seu) e CPU no modo contra o computador | Claude |
+| 52 | **Conexão**: retransmissão quando o Wi-Fi não deixa os celulares se falarem, reconexão automática, botão 🔍 TESTAR CONEXÃO com o motivo da falha; **torneio em passos** com convite pelo WhatsApp; pergunta antes de SAIR | Claude |
 | 51 | Tela de vitória com **WINNER!** escrito certo em inglês | Claude |
 | 50 | **Online mais simples, em passos**: primeiro CRIAR SALA ou ENTRAR NA SALA DO AMIGO; quem cria vê só o código grande, CONVIDAR PELO WHATSAPP e CANCELAR; quem entra vê só o campo do código. **Convite por link**: o amigo toca no link do WhatsApp, toca em JOGAR e entra direto na sala | Claude |
 | 49 | **Fluidez.** Online: sem risco preto nem recife fora do lugar na tela do convidado; o anfitrião envia 50 quadros por segundo em vez de 30; cada celular mostra os textos da luta no próprio idioma. Pulo: não se perde mais depois de golpe ou chute e sai na hora ao aterrissar. Carregamento: as imagens ficam guardadas entre lutas e são preparadas no menu, e o CARREGANDO só aparece se demorar. **O convidado vê o próprio lutador andar e pular na hora**, sem esperar a resposta do anfitrião | Claude |
@@ -173,12 +175,13 @@ No celular, os botões de toque controlam o Jogador 1.
 | 105 | Janela do online confusa (o sobrinho criava a sala e depois tentava entrar com o código) | 50 | A janela agora vai em passos. Primeiro só aparecem dois botões grandes: 🏠 CRIAR SALA e 🔑 ENTRAR NA SALA DO AMIGO. Quem cria vê só o código grande, 📲 CONVIDAR PELO WHATSAPP e CANCELAR, sem nenhum campo para digitar código. Quem vai entrar vê só o campo do código, ENTRAR e VOLTAR. Se errar o código, continua no mesmo passo com o aviso. Conectado, a janela fecha; tocando em ONLINE de novo aparece SAIR DA SALA |
 | 106 | Convidar quem está em outra casa | 50 | O botão 📲 CONVIDAR PELO WHATSAPP abre o compartilhar do celular (WhatsApp ou outro) com a mensagem e um link do site com o código da sala (`?sala=CÓDIGO`). Quem abre o link vê "Você foi convidado para a sala …" na abertura; ao tocar em JOGAR, o jogo vai sozinho para o online e entra na sala. No Android, se o jogo foi instalado pelo Chrome, o link costuma abrir direto no app. Senão, abre no Chrome e funciona igual |
 | 107 | Escrever WINNER certo | 51 | A tela de vitória mostrava "WINER!" e agora mostra "WINNER!". Na galeria, a legenda do desenho do Dr. Kabum × Gladiator continua "WINER!", como está escrito no desenho |
-| 108 | Online não conectava no mesmo Wi-Fi (isolamento do roteador) | Retransmissão TURN (Metered) + taxa de envio menor quando retransmitido | ✅ |
-| 109 | Sem saber por que não conecta | Botão 🔍 TESTAR CONEXÃO e diagnóstico automático na falha (navegador bloqueando, sem internet, retransmissão) | ✅ |
-| 110 | Queda de conexão ao trocar de app | Reconexão automática do celular ao voltar | ✅ |
-| 111 | Torneio confuso para crianças | Janela passo a passo: CRIAR ou ENTRAR, convite no WhatsApp, entra sozinho pelo link | ✅ |
-| 112 | Sobrinho saía sem querer | Pergunta "Sair?" com NÃO, FICAR / SIM, SAIR | ✅ |
-| 113 | Torneio com 3–7 pessoas (todos contra todos / grupos) e SAIR na tela das chaves | Próxima fase (53) | ⏳ |
+| 108 | Online não conectava no mesmo Wi-Fi (roteador separa os celulares) | 52 | Retransmissão (TURN) quando a ligação direta falha; envia menos quadros quando retransmite |
+| 109 | Sem saber por que não conecta | 52 | Botão 🔍 TESTAR CONEXÃO e motivo da falha na tela (navegador bloqueando, sem internet, retransmissão) |
+| 110 | Queda de conexão ao trocar de app | 52 | Reconexão automática ao voltar para o jogo |
+| 111 | Torneio confuso para crianças | 52 | Janela passo a passo: CRIAR ou ENTRAR, convite pelo WhatsApp, entra sozinho pelo link |
+| 112 | Sobrinho saía sem querer | 52 | Pergunta "Sair?" com NÃO, FICAR / SIM, SAIR |
+| 113 | Torneio com 3–7 pessoas e SAIR na tela das chaves | — | Pendente: todos contra todos (3–5), grupos (6–8), chaves (9–16) e botão SAIR DO TORNEIO |
+| 114 | Difícil saber qual lutador é o seu | 53 | Rosto do lutador ao lado da barra de vida + ▼ VOCÊ em cima do seu boneco (só na sua tela) |
 
 ### 🔜 Próximos (prioridade)
 
