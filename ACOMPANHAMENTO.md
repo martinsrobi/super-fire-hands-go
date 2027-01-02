@@ -13,6 +13,7 @@
 | 16 | Base: 10 lutadores, 4 cenários, CPU, combo de 3, especial, treino, toque no celular | Robson |
 | 17 | **BLINDMEN** com a arte definitiva (pose `charge`, `fireHands`, `palmBurst`), botão **SORTEAR** na seleção | Robson |
 | 18 | Impacto, contagem, relógio, HUD do desenho, tela WINER, 2 jogadores, controle de videogame, IA com 3 níveis, sons novos, nomes do desenho, galeria extra, arquivo 3× menor e offline | Claude (base: Fase 17 do Robson) |
+| 54 | **Online sem travar**: pacotes ~70% menores (o placar e a sombra são desenhados em cada celular, enfeites do cenário mandados mais devagar), fila controlada para não acumular atraso, movimento suave no celular de quem entra, resolução Full HD (iPhone um pouco menor no online), 14 s de tolerância antes de derrubar alguém. **Torneio novo**: 3–5 pessoas todos contra todos + final; 6–8 dois grupos + semifinal + final; 9–16 chaves. Botão ✖ SAIR na tela das chaves. Seta ▼ VOCÊ só quando os dois escolhem o mesmo lutador | Claude |
 | 53 | **Saber quem é quem**: rosto do lutador ao lado da barra de vida, com o nome dele; ▼ VOCÊ em cima do seu boneco (cada celular vê o seu) e CPU no modo contra o computador | Claude |
 | 52 | **Conexão**: retransmissão quando o Wi-Fi não deixa os celulares se falarem, reconexão automática, botão 🔍 TESTAR CONEXÃO com o motivo da falha; **torneio em passos** com convite pelo WhatsApp; pergunta antes de SAIR | Claude |
 | 51 | Tela de vitória com **WINNER!** escrito certo em inglês | Claude |
@@ -180,8 +181,11 @@ No celular, os botões de toque controlam o Jogador 1.
 | 110 | Queda de conexão ao trocar de app | 52 | Reconexão automática ao voltar para o jogo |
 | 111 | Torneio confuso para crianças | 52 | Janela passo a passo: CRIAR ou ENTRAR, convite pelo WhatsApp, entra sozinho pelo link |
 | 112 | Sobrinho saía sem querer | 52 | Pergunta "Sair?" com NÃO, FICAR / SIM, SAIR |
-| 113 | Torneio com 3–7 pessoas e SAIR na tela das chaves | — | Pendente: todos contra todos (3–5), grupos (6–8), chaves (9–16) e botão SAIR DO TORNEIO |
+| 113 | Torneio com poucas pessoas cheio de "passa direto" e sem SAIR nas chaves | 54 | 3–5 pessoas: todos contra todos + final; 6–8: dois grupos + semifinal + final; 9–16: chaves; botão ✖ SAIR a qualquer hora |
 | 114 | Difícil saber qual lutador é o seu | 53 | Rosto do lutador ao lado da barra de vida + ▼ VOCÊ em cima do seu boneco (só na sua tela) |
+| 115 | Online travando, principalmente em iPhone e no torneio com 6 | 54 | Cada pacote tinha ~6,5 KB (placar e sombras redesenhados e reenviados a cada quadro): agora ~2 KB; fila controlada; movimento suave; Full HD |
+| 116 | Seta VOCÊ aparecia mesmo com lutadores diferentes | 54 | Seta só quando os dois usam o mesmo lutador; o VOCÊ/CPU no placar continua |
+| 117 | Objetos que ficavam “presos” na tela do convidado quando ele entrava na luta | 54 | O organizador manda a cena completa quando o convidado fica pronto |
 
 ### 🔜 Próximos (prioridade)
 
